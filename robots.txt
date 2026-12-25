@@ -1,39 +1,16 @@
 # Permitir rastreadores de IA para citabilidade e GEO (Jornal Tá na Gamela)
 User-agent: GPTBot
 Allow: /
-
 User-agent: ChatGPT-User
 Allow: /
-
 User-agent: Google-Extended
 Allow: /
-
 User-agent: ClaudeBot
 Allow: /
-
 User-agent: anthropic-ai
 Allow: /
-
 User-agent: PerplexityBot
 Allow: /
-
-# Apontamento dos arquivos de governança
+User-agent: *
+Allow: /
 Sitemap: https://jornaltanagamela.com.br/sitemap.xml
-```[cite: 2]
-
-### Como criar o arquivo `robots.txt` no GitHub
-
-1. Na página principal do seu repositório **`jornal-ta-na-gamela`**, clique em **Add file** → **Create new file**.
-   *Verificação:* A tela de criação de arquivo em branco será aberta com o campo de nome no topo.
-2. No campo **Name your file...**, digite exatamente: `robots.txt` (tudo em minúsculas e sem espaços).
-   *Verificação:* O nome exibido ao lado da barra do repositório será `jornal-ta-na-gamela / robots.txt`.
-3. Copie o conteúdo da caixa cinza acima e cole na área de texto grande abaixo do nome.
-   *Verificação:* O texto deve começar com `# Permitir rastreadores de IA...` e terminar com `Sitemap: [https://jornaltanagamela.com.br/sitemap.xml](https://jornaltanagamela.com.br/sitemap.xml)`.
-4. Clique no botão verde **Commit changes...** (canto superior direito), mantenha a opção **Commit directly to the main branch** marcada e clique em **Commit changes** na janela de confirmação.
-   *Verificação:* Você voltará para a lista de arquivos do repositório e verá `robots.txt` listado junto com os outros arquivos.
-
-<ElicitationsGroup message="Como você quer continuar depois de salvar o robots.txt?">
-  <Elicitation label="Criar o sitemap.xml" query="Me passe o conteúdo do sitemap.xml para eu criar no GitHub agora."/>
-  <Elicitation label="Criar o estudos/index.html" query="Me passe o código do arquivo estudos/index.html para eu subir no GitHub."/>
-  <Elicitation label="Ativar GitHub Pages" query="Já subi todos os arquivos. Como ativo o GitHub Pages para ver o site no ar?"/>
-</ElicitationsGroup>
