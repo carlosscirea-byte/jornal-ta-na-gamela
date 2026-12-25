@@ -10,9 +10,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
-</urlset>
-<url>
+  <url>
     <loc>https://jornaltanagamela.com.br/guia</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
+</urlset>
