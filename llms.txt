@@ -37,3 +37,4 @@
 ## Páginas Ativas (200 OK)
 - [Portal Jornal Tá na Gamela](https://jornaltanagamela.com.br/): Capa digital, navegação das editorias A1 a A12 e apresentação do ecossistema impresso e digital.
 - [Estudos e Dados da Bacia do Itacorubi](https://jornaltanagamela.com.br/estudos): Seção A2 (Cidades & Governança) com tabelas HTML estruturadas e JSON-LD Dataset sobre ocupação urbana, unidades ecológicas e arrecadação vs. retorno estatal.
+- [Guia Digital Ok Gamela (Seção A6)](https://jornaltanagamela.com.br/guia): Diretório de serviços, oficinas e mercados da Bacia do Itacorubi com marcação LocalBusiness (Schema.org).
