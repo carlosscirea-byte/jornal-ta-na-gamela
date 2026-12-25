@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jornal Tá na Gamela | Bacia do Itacorubi — Florianópolis</title>
+  <meta name="description" content="Jornalismo hiperlocal exclusivo da Bacia do Itacorubi (Florianópolis/SC). Edição impressa de colecionador, dados abertos em /estudos e o Guia Digital Ok Gamela.">
+  <link rel="canonical" href="https://jornaltanagamela.com.br/">
+
+  <!-- Fontes Oficiais: Playfair Display + Roboto -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+  <!-- Dados Estruturados (Schema.org / GEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "NewsMediaOrganization",
+        "@id": "https://jornaltanagamela.com.br/#organization",
+        "name": "Jornal Tá na Gamela",
+        "url": "https://jornaltanagamela.com.br/",
+        "areaServed": {
+          "@type": "Place",
+          "name": "Bacia do Itacorubi, Florianópolis - SC, Brasil"
+        },
+        "description": "Veículo de jornalismo hiperlocal exclusivo da Bacia do Itacorubi, unindo edição impressa de colecionador e o guia digital Ok Gamela."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://jornaltanagamela.com.br/#website",
+        "url": "https://jornaltanagamela.com.br/",
+        "name": "Jornal Tá na Gamela",
+        "publisher": {
+          "@id": "https://jornaltanagamela.com.br/#organization"
+        },
+        "inLanguage": "pt-BR"
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --navy: #0f172a;
+      --navy-deep: #020617;
+      --navy-mid: #1e293b;
+      --amber: #f59e0b;
+      --amber-dark: #b45309;
+      --amber-soft: #fffbeb;
+      --red: #dc2626;
+      --red-dark: #b91c1c;
+      --bg: #f8fafc;
+      --white: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    h1, h2, h3, .font-serif {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Barra Superior de Utilidade */
+    .utility-bar {
+      background: var(--navy-deep);
+      color: #cbd5e1;
+      font-size: 0.78rem;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .utility-bar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .utility-pill {
+      color: var(--amber);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    /* Cabeçalho / Masthead */
+    .masthead {
+      background: var(--navy);
+      color: var(--white);
+      border-bottom: 4px solid var(--amber);
+      padding: 20px 0 26px;
+    }
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #94a3b8;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .masthead-main {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 24px;
+    }
+    .brand-box {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .logo-badge {
+      background: var(--white);
+      color: var(--navy);
+      border: 3px solid var(--amber);
+      border-radius: 8px;
+      padding: 12px 20px;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    }
+    .logo-badge .kicker {
+      display: block;
+      font-size: 0.65rem;
+      font-weight: 900;
+      letter-spacing: 0.18em;
+      color: var(--amber-dark);
+      text-transform: uppercase;
+    }
+    .logo-badge .title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.85rem;
+      font-weight: 900;
+      line-height: 1.05;
+      color: var(--navy);
+    }
+    .brand-subtitle {
+      font-size: 0.92rem;
+      color: #e2e8f0;
+      max-width: 480px;
+    }
+    .brand-subtitle strong {
+      color: var(--amber);
+      display: block;
+      margin-bottom: 4px;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .masthead-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: flex-end;
+    }
+    .btn-cta-red {
+      background: var(--red);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 12px 20px;
+      border-radius: 6px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 4px 12px rgba(220,38,38,0.35);
+      transition: background 0.2s ease;
+    }
+    .btn-cta-red:hover { background: var(--red-dark); }
+    .btn-outline-amber {
+      border: 1px solid var(--amber);
+      color: var(--amber);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 6px;
+      transition: background 0.2s ease;
+    }
+    .btn-outline-amber:hover {
+      background: rgba(245,158,11,0.15);
+    }
+
+    /* Navegação Sticky */
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--white);
+      border-bottom: 2px solid var(--border);
+      box-shadow: 0 2px 8px rgba(15,23,42,0.06);
+    }
+    .nav-scroll {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 10px 0;
+      scrollbar-width: thin;
+    }
+    .nav-link {
+      white-space: nowrap;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--navy);
+      transition: all 0.2s ease;
+    }
+    .nav-link:hover, .nav-link.active {
+      background: var(--navy);
+      color: var(--white);
+      border-color: var(--navy);
+    }
+
+    /* Grid Principal da Capa */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 24px;
+      margin: 28px 0;
+    }
+    .lead-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-top: 5px solid var(--red);
+      border-radius: 8px;
+      padding: 32px;
+      box-shadow: 0 4px 16px rgba(15,23,42,0.04);
+    }
+    .badge-red {
+      display: inline-block;
+      background: var(--red);
+      color: var(--white);
+      font-size: 0.7rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 14px;
+    }
+    .lead-card h1 {
+      font-size: 2.2rem;
+      line-height: 1.18;
+      color: var(--navy);
+      margin-bottom: 14px;
+    }
+    .lead-card .standfirst {
+      font-size: 1.05rem;
+      color: #475569;
+      margin-bottom: 20px;
+    }
+    .lead-meta {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      flex-wrap: wrap;
+    }
+    .btn-primary-navy {
+      background: var(--navy);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 0.86rem;
+      padding: 10px 18px;
+      border-radius: 6px;
+      display: inline-block;
+    }
+    .btn-primary-navy:hover { background: var(--navy-mid); }
+
+    .sidebar-box {
+      background: var(--amber-soft);
+      border: 2px solid var(--amber);
+      border-radius: 8px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .sidebar-box .kicker {
+      font-size: 0.72rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--amber-dark);
+      margin-bottom: 8px;
+    }
+    .sidebar-box h2 {
+      font-size: 1.5rem;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+    .agenda-list {
+      list-style: none;
+      margin-bottom: 18px;
+    }
+    .agenda-list li {
+      border-bottom: 1px solid rgba(180,83,9,0.2);
+      padding: 10px 0;
+      font-size: 0.88rem;
+    }
+    .agenda-list li:last-child { border-bottom: none; }
+    .agenda-list strong { color: var(--navy); display: block; }
+
+    /* Banner Ponte Impresso -> Digital */
+    .bridge-banner {
+      background: linear-gradient(90deg, var(--navy) 0%, var(--navy-mid) 100%);
+      color: var(--white);
+      border-left: 6px solid var(--amber);
+      border-radius: 8px;
+      padding: 24px 28px;
+      margin-bottom: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .bridge-banner h2 {
+      font-size: 1.45rem;
+      margin-bottom: 4px;
+    }
+    .bridge-banner p {
+      color: #cbd5e1;
+      font-size: 0.92rem;
+    }
+
+    /* Bloco Information Gain (/estudos) */
+    .estudos-callout {
+      background: var(--white);
+      border: 2px solid var(--navy);
+      border-radius: 8px;
+      padding: 28px;
+      margin-bottom: 36px;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .estudos-metrics {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    .metric-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px;
+      text-align: center;
+    }
+    .metric-card .num {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.55rem;
+      font-weight: 900;
+      color: var(--red);
+      display: block;
+    }
+    .metric-card .label {
+      font-size: 0.76rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    /* Grade das 12 Editorias */
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      border-bottom: 3px solid var(--navy);
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .section-header h2 {
+      font-size: 1.65rem;
+      color: var(--navy);
+    }
+    .filter-row {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+    .filter-btn {
+      background: var(--white);
+      border: 1px solid var(--border);
+      color: var(--navy);
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .filter-btn.active {
+      background: var(--amber);
+      border-color: var(--amber-dark);
+      color: var(--navy-deep);
+    }
+    .sections-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-bottom: 40px;
+    }
+    .editoria-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: 6px;
+      padding: 20px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .editoria-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(15,23,42,0.08);
+    }
+    .editoria-card.highlight {
+      border-left-color: var(--amber);
+    }
+    .editoria-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .editoria-code {
+      background: var(--navy);
+      color: var(--amber);
+      font-size: 0.72rem;
+      font-weight: 900;
+      padding: 3px 8px;
+      border-radius: 4px;
+      letter-spacing: 0.05em;
+    }
+    .editoria-nicho {
+      font-size: 0.72rem;
+      color: var(--muted);
+      font-weight: 700;
+    }
+    .editoria-card h3 {
+      font-size: 1.25rem;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+    .editoria-card p {
+      font-size: 0.88rem;
+      color: #475569;
+    }
+    .card-link {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--amber-dark);
+    }
+
+    /* Faixa Apoiadores & Boca no Trombone */
+    .community-band {
+      background: #0f172a;
+      color: var(--white);
+      padding: 36px 0;
+      border-top: 4px solid var(--amber);
+    }
+    .community-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+    .community-band h3 {
+      font-size: 1.45rem;
+      margin-bottom: 10px;
+      color: var(--amber);
+    }
+    .community-band p {
+      font-size: 0.9rem;
+      color: #cbd5e1;
+      margin-bottom: 14px;
+    }
+
+    /* Rodapé Canônico */
+    footer {
+      background: var(--navy-deep);
+      color: #94a3b8;
+      padding: 28px 0;
+      font-size: 0.82rem;
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .footer-links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .footer-links a {
+      color: #e2e8f0;
+      font-weight: 500;
+    }
+    .footer-links a:hover { color: var(--amber); }
+
+    @media (max-width: 860px) {
+      .masthead-main, .hero-grid, .estudos-callout, .community-grid {
+        grid-template-columns: 1fr;
+      }
+      .masthead-actions { align-items: flex-start; }
+      .sections-grid { grid-template-columns: 1fr; }
+      .lead-card h1 { font-size: 1.75rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Barra Superior de Utilidade -->
+  <div class="utility-bar">
+    <div class="container">
+      <span>📍 <strong>Bacia do Itacorubi</strong> • Florianópolis / SC</span>
+      <span class="utility-pill">EDIÇÃO DE COLECIONADOR • Nº 01</span>
+      <span>🌐 jornaltanagamela.com.br</span>
+    </div>
+  </div>
+
+  <!-- Cabeçalho / Masthead -->
+  <header class="masthead">
+    <div class="container">
+      <div class="masthead-top">
+        <span>JORNAL • BACIA DO ITACORUBI</span>
+        <span>CRÔNICA, MEMÓRIA &amp; DADOS ABERTOS</span>
+      </div>
+      <div class="masthead-main">
+        <div class="brand-box">
+          <div class="logo-badge">
+            <span class="kicker">Jornal Hiperlocal</span>
+            <span class="title">Tá na Gamela</span>
+          </div>
+          <div class="brand-subtitle">
+            <strong>Território Exclusivo</strong>
+            Itacorubi • Córrego Grande • Santa Mônica • Trindade • Pantanal • Carvoeira • Parque São Jorge • João Paulo
+          </div>
+        </div>
+        <div class="masthead-actions">
+          <a href="#ok-gamela" class="btn-cta-red">🎙️ Abrir Gamela Lover (GPS / Voz)</a>
+          <a href="./estudos" class="btn-outline-amber">📊 Ver Dossiê /estudos</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navegação Sticky das 12 Seções -->
+  <nav class="sticky-nav" aria-label="Editorias A1 a A12">
+    <div class="container">
+      <div class="nav-scroll">
+        <a href="#a1" class="nav-link active">A1 Capa</a>
+        <a href="#a2" class="nav-link">A2 Cidades</a>
+        <a href="#a3" class="nav-link">A3 Memória</a>
+        <a href="#a4" class="nav-link">A4 Comunidade</a>
+        <a href="#a5" class="nav-link">A5 Vizinhos</a>
+        <a href="#a6" class="nav-link">A6 Serviços</a>
+        <a href="#a7" class="nav-link">A7 Desporto</a>
+        <a href="#a8" class="nav-link">A8 Cultura</a>
+        <a href="#a9" class="nav-link">A9 Educação</a>
+        <a href="#a10" class="nav-link">A10 Saúde</a>
+        <a href="#a11" class="nav-link">A11 Urbanismo</a>
+        <a href="#a12" class="nav-link">A12 Ambiente</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- Grid Principal da Capa -->
+    <section class="hero-grid" id="a1">
+      <article class="lead-card">
+        <span class="badge-red">A1 • Capa • Edição Nº 01</span>
+        <h1>A Bacia do Itacorubi em números, memória e voz de quem vive aqui</h1>
+        <p class="standfirst">
+          Nasce o ecossistema editorial que une o jornal impresso de colecionador à infraestrutura de dados abertos e ao Guia Digital de Proximidade (Ok Gamela) — conectando vizinhos, comércio local e cobrança cívica com transparência.
+        </p>
+        <div class="lead-meta">
+          <span>⏱️ Leitura: 4 min</span>
+          <span>📍 Itacorubi • Córrego Grande • Trindade</span>
+          <a href="./estudos" class="btn-primary-navy">Ler dossiê completo →</a>
+        </div>
+      </article>
+
+      <aside class="sidebar-box">
+        <div>
+          <span class="kicker">Coluna Fixa • Agenda</span>
+          <h2>Pega Daza!</h2>
+          <ul class="agenda-list">
+            <li>
+              <strong>Dossiê Arrecadação vs. Infraestrutura</strong>
+              Acesse as tabelas limpas da ETE do Itacorubi e do ISS/IPTU na seção A2.
+            </li>
+            <li>
+              <strong>Ok Gamela / Comércio Local</strong>
+              Mapeamento de serviços de proximidade: padarias, chaveiros 24h e oficinas do bairro.
+            </li>
+            <li>
+              <strong>Boca no Trombone</strong>
+              Envie pautas, fotos e relatos do seu bairro para a edição impressa.
+            </li>
+          </ul>
+        </div>
+        <a href="#comunidade" class="btn-primary-navy" style="text-align:center;">Enviar pauta do bairro</a>
+      </aside>
+    </section>
+
+    <!-- Banner de Ponte (Impresso -> Digital) -->
+    <section class="bridge-banner" id="ok-gamela">
+      <div>
+        <h2>Precisando de mecânico, pão quente ou chaveiro agora?</h2>
+        <p>O <strong>Ok Gamela / Gamela Lover</strong> é o guia digital por voz e proximidade que valoriza a portinha do bairro e financia a edição impressa.</p>
+      </div>
+      <a href="#a6" class="btn-cta-red">Explorar Guia Local (A6) →</a>
+    </section>
+
+    <!-- Bloco de Information Gain (/estudos) -->
+    <section class="estudos-callout" id="estudos-destaque">
+      <div>
+        <span class="badge-red" style="background:var(--navy);color:var(--amber);">A2 • Information Gain • Dados Abertos</span>
+        <h2 style="font-size:1.65rem;color:var(--navy);margin-bottom:10px;">Dossiê da Bacia do Itacorubi: Arrecadação vs. Retorno</h2>
+        <p style="font-size:0.94rem;color:#475569;margin-bottom:16px;">
+          Nossos levantamentos próprios estão publicados em tabelas HTML limpas e estruturadas em Schema.org (<code>Dataset</code>), garantindo leitura precisa por moradores, pesquisadores e assistentes de IA.
+        </p>
+        <a href="./estudos" class="btn-primary-navy">Abrir página /estudos →</a>
+      </div>
+      <div class="estudos-metrics">
+        <div class="metric-card">
+          <span class="num">117.222</span>
+          <span class="label">Moradores atendidos na ETE (vs. 35 mil projetados)</span>
+        </div>
+        <div class="metric-card">
+          <span class="num">+113%</span>
+          <span class="label">Crescimento do ISS municipal em 4 anos</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grade das 12 Editorias -->
+    <div class="section-header">
+      <h2>Mapa das 12 Editorias (A1–A12)</h2>
+      <span style="font-size:0.82rem;color:var(--muted);">Selecione um foco para destacar</span>
+    </div>
+
+    <div class="filter-row" role="group" aria-label="Filtros das editorias">
+      <button class="filter-btn active" onclick="filtrarEditorias('todas', this)">Todas (12)</button>
+      <button class="filter-btn" onclick="filtrarEditorias('geo', this)">Foco GEO / IA (A2, A6, A9)</button>
+      <button class="filter-btn" onclick="filtrarEditorias('territorio', this)">Território &amp; Cultura</button>
+    </div>
+
+    <section class="sections-grid" id="grid-editorias">
+      <article class="editoria-card" data-tag="territorio">
+        <div class="editoria-top">
+          <span class="editoria-code">A1 • CAPA</span>
+          <span class="editoria-nicho">Urgências &amp; chaveiro 24h</span>
+        </div>
+        <h3>Capa</h3>
+        <p>Matéria central de alto impacto, perfil humano ou pauta causal de interesse da Bacia do Itacorubi.</p>
+      </article>
+
+      <article class="editoria-card highlight" id="a2" data-tag="geo">
+        <div class="editoria-top">
+          <span class="editoria-code">A2 • CIDADES</span>
+          <span class="editoria-nicho">Auto, elétrica &amp; resgate</span>
+        </div>
+        <h3>Cidades &amp; Governança</h3>
+        <p>Infraestrutura, mobilidade, arrecadação vs. retorno e saneamento da ETE do Itacorubi em dados abertos.</p>
+        <a href="./estudos" class="card-link">Acessar tabelas em /estudos →</a>
+      </article>
+
+      <article class="editoria-card" id="a3" data-tag="territorio">
+        <div class="editoria-top">
+          <span class="editoria-code">A3 • MEMÓRIA</span>
+          <span class="editoria-nicho">Padarias &amp; cafés</span>
+        </div>
+        <h3>Memória &amp; Tradição</h3>
+        <p>História da Ilha de Santa Catarina, origens do território e resgate cultural manezinho.</p>
+      </article>
+
+      <article class="editoria-card" id="a4" data-tag="territorio">
+        <div class="editoria-top">
+          <span class="editoria-code">A4 • COMUNIDADE</span>
+          <span class="editoria-nicho">Hortifrúti &amp; quitanda</span>
+        </div>
+        <h3>Comunidade &amp; Ação Social</h3>
+        <p>Associações de bairro, ações coletivas e projetos sociais da Bacia.</p>
+      </article>
+
+      <article class="editoria-card" id="a5" data-tag="territorio">
+        <div class="editoria-top">
+          <span class="editoria-code">A5 • VIZINHOS</span>
+          <span class="editoria-nicho">Ferragens &amp; manutenção</span>
+        </div>
+        <h3>Vizinhos &amp; Crônicas</h3>
+        <p>Perfis humanos, crônicas do cotidiano e histórias enviadas por moradores.</p>
+      </article>
+
+      <article class="editoria-card highlight" id="a6" data-tag="geo">
+        <div class="editoria-top">
+          <span class="editoria-code">A6 • SERVIÇOS</span>
+          <span class="editoria-nicho">Comércio de proximidade</span>
+        </div>
+        <h3>Serviços &amp; Economia Local</h3>
+        <p>Motor comercial do Guia Digital <strong>Ok Gamela</strong>, estruturado em <code>LocalBusiness</code> para recomendação em IAs.</p>
+      </article>
+
+      <article class="editoria-card" id="a7" data-tag="territorio">
+        <div class="editoria-top">
+          <span class="editoria-code">A7 • DESPORTO</span>
+          <span class="editoria-nicho">Pilates, fisio &amp; esportes</span>
+        </div>
+        <h3>Desporto &amp; Saúde Ativa</h3>
+        <p>Esporte local, saúde ao ar livre e iniciativas como o voo livre na Bacia.</p>
+      </article>
+
+      <article class="editoria-card" id="a8" data-tag="territorio">
+        <div class="editoria-top">
+          <span class="editoria-code">A8 • CULTURA</span>
+          <span class="editoria-nicho">Gastronomia &amp; encontros</span>
+        </div>
+        <h3>Cultura &amp; Gastronomia</h3>
+        <p>Arte, música, gastronomia regional e agenda de eventos da região.</p>
+      </article>
+
+      <article class="editoria-card highlight" id="a9" data-tag="geo">
+        <div class="editoria-top">
+          <span class="editoria-code">A9 • EDUCAÇÃO</span>
+          <span class="editoria-nicho">Escolas &amp; inovação</span>
+        </div>
+        <h3>Educação &amp; Inovação</h3>
+        <p>Ecossistema UFSC, UDESC, polos tecnológicos do Itacorubi e citabilidade na era da IA.</p>
+      </article>
+
+      <article class="editoria-card" id="a10" data-tag="territorio">
+        <div class="editoria-top">
+          <span class="editoria-code">A10 • SAÚDE</span>
+          <span class="editoria-nicho">Clínicas &amp; bem-estar</span>
+        </div>
+        <h3>Saúde &amp; Qualidade de Vida</h3>
+        <p>Bem-estar, rede de atendimento e promoção da saúde comunitária.</p>
+      </article>
+
+      <article class="editoria-card" id="a11" data-tag="territorio">
+        <div class="editoria-top">
+          <span class="editoria-code">A11 • URBANISMO</span>
+          <span class="editoria-nicho">Estilo local &amp; serviços</span>
+        </div>
+        <h3>Urbanismo &amp; Planejamento</h3>
+        <p>Plano Diretor, verticalização, IPTU e desenvolvimento urbano sustentável.</p>
+      </article>
+
+      <article class="editoria-card" id="a12" data-tag="territorio">
+        <div class="editoria-top">
+          <span class="editoria-code">A12 • AMBIENTE</span>
+          <span class="editoria-nicho">Pets &amp; natureza</span>
+        </div>
+        <h3>Ambiente &amp; Sustentabilidade</h3>
+        <p>Manguezal do Itacorubi, saneamento (ETE), parques e preservação da Bacia.</p>
+      </article>
+    </section>
+  </main>
+
+  <!-- Apoiadores Culturais & Boca no Trombone -->
+  <section class="community-band" id="comunidade">
+    <div class="container community-grid">
+      <div>
+        <h3>Apoiadores Culturais</h3>
+        <p>Espaço reservado para os negócios âncora e parceiros que fortalecem o jornalismo hiperlocal independente na Bacia do Itacorubi.</p>
+      </div>
+      <div>
+        <h3>Boca no Trombone</h3>
+        <p>Tem uma pauta, denúncia de zeladoria ou história de vizinho para contar? Envie para a redação pelo canal oficial do Jornal Tá na Gamela.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé Canônico -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:#ffffff;">Jornal Tá na Gamela</strong> — Domínio oficial: <span>jornaltanagamela.com.br</span>
+      </div>
+      <div class="footer-links">
+        <a href="./estudos">/estudos</a>
+        <a href="./llms.txt">/llms.txt</a>
+        <a href="./robots.txt">/robots.txt</a>
+        <a href="./sitemap.xml">/sitemap.xml</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function filtrarEditorias(tipo, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('#grid-editorias .editoria-card').forEach(card => {
+        if (tipo === 'todas' || card.dataset.tag === tipo) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>
