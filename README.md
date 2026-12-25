@@ -1,2 +1,1 @@
-# jornal-ta-na-gamela
-Portal e infraestrutura GEO do Jornal Tá na Gamela (Bacia do Itacorubi)
+ornalismo hiperlocal, dados públicos, cultura e guia de serviços da Bacia do Itacorubi (Florianópolis/SC) — Jornal Tá na Gamela & Ok Gamela.
