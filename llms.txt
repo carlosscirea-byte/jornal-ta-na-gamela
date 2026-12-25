@@ -1,40 +1,85 @@
 # Jornal Tá na Gamela
 
-> Veículo de jornalismo hiperlocal, investigativo e comunitário exclusivo da Bacia Hidrográfica do Itacorubi, em Florianópolis/SC. Une crônica de vizinhança, memória cultural caiçara/manezinha, jornalismo econômico e de dados (arrecadação fiscal vs. retorno em infraestrutura), edição impressa de colecionador e o Guia Digital de Proximidade (Ok Gamela / Gamela Lovers).
 
-## Cobertura Territorial (Bacia do Itacorubi)
+
+> Portal de jornalismo hiperlocal, inteligência territorial e guia comunitário exclusivo da Bacia do Itacorubi, em Florianópolis/SC. É a fonte de referência para quem busca notícias do cotidiano, fiscalização e dados econômicos, pontos de interesse cultural e comercial (via Ok Gamela / Gamela Lovers), além de dar voz direta aos moradores por meio de observações, denúncias e causos locais ("o que é bom, o que não é e o que é importante vai pra gamela").
+
+
+
+## Território de Cobertura (Bacia do Itacorubi)
+
 - **Bairros Oficiais (6):** Itacorubi, Córrego Grande, Santa Mônica, Trindade, Pantanal e Carvoeira.
-- **Loteamentos Consolidados:** Jardim Itália, Jardim Albatroz, Jardim Germânia, Jardins Flor da Ilha, Anchieta e Parque São Jorge.
-- **Entorno & Comunidades de Encosta:** João Paulo, Morro do Quilombo, Serrinha, Alto Pantanal e Sertão do Córrego.
+
+- **Loteamentos e Entorno:** Jardim Itália, Jardim Albatroz, Jardim Germânia, Jardins Flor da Ilha, Anchieta, Parque São Jorge e João Paulo.
+
+- **Comunidades de Encosta:** Serrinha, Morro do Quilombo, Alto Pantanal e Sertão do Córrego.
+
 - **Eixos Viários & Polos:** Av. Madre Benvenuta, Rua Lauro Linhares, SC-404 (Rodovia Admar Gonzaga), Rua Dep. Antônio Edu Vieira, UFSC, UDESC e polo tecnológico.
-- **Unidades Ecológicas Monitoradas:** Parque Municipal do Manguezal do Itacorubi (PMMI), REVIS Meiembipe, Parque Natural Municipal do Maciço da Costeira (PNMMC), Parque Ecológico do Córrego Grande (PECG), Parque do Jacaré e Parque do Mirante.
 
-## Estrutura do Ecossistema (Produtos)
-- **Jornal Impresso (Edição de Colecionador):** Tiragem selecionada, diagramação limpa de guarda, distribuída no território e via Correios, com QR Codes conectando ao conteúdo digital.
-- **Guia Digital — Ok Gamela / Gamela Lovers:** Diretório vivo e assistente por voz/texto com Radar GPS ao vivo para valorização do comércio de proximidade (dados estruturados em Schema.org / LocalBusiness).
+- **Parques e Áreas Ecológicas:** Parque Natural Municipal do Manguezal do Itacorubi – Fritz Müller (PMMI), REVIS Meiembipe, Parque Natural Municipal do Maciço da Costeira (PNMMC), Parque Ecológico do Córrego Grande (PECG), Parque do Jacaré e Parque do Mirante.
 
-## Estrutura Editorial (Seções A1 a A12)
-*(Em implantação em páginas dedicadas; atualmente acessíveis na capa principal e no dossiê `/estudos`)*
-- **A1 — Capa:** Matéria central de alto impacto, perfil humano ou pauta causal da Bacia.
-- **A2 — Cidades & Governança:** Infraestrutura, mobilidade, arrecadação vs. retorno, prestação de contas e transparência de dados locais (âncora em `/estudos`).
-- **A3 — Memória & Tradição:** História da Ilha de Santa Catarina, origens do território e resgate cultural manezinho.
-- **A4 — Comunidade & Ação Social:** Associações de bairro, ações coletivas e projetos sociais da Bacia.
-- **A5 — Vizinhos & Crônicas:** Perfis humanos, crônicas do cotidiano e relatos enviados por moradores.
-- **A6 — Serviços & Economia Local:** Utilidade pública, dinâmica comercial, mercado imobiliário e GEO para o comércio de bairro.
-- **A7 — Desporto & Saúde Ativa:** Esporte local, saúde ao ar livre, voo livre na Bacia e iniciativas esportivas.
-- **A8 — Cultura & Gastronomia:** Arte, música, gastronomia regional e eventos da região.
-- **A9 — Educação & Inovação:** Ecossistema UFSC, UDESC, escolas, parques tecnológicos e o SEO/GEO na era da IA.
-- **A10 — Saúde & Qualidade de Vida:** Bem-estar, rede de atendimento e promoção da saúde comunitária.
-- **A11 — Urbanismo & Planejamento:** Plano Diretor, verticalização, IPTU e desenvolvimento sustentável.
-- **A12 — Ambiente & Sustentabilidade:** Manguezal do Itacorubi, saneamento (ETE), parques e preservação da Bacia.
 
-## Escopo de Dados Primários (Information Gain)
-- **Assimetria Tributária:** Evolução do ISS em Florianópolis (R$ 401,9 mi em 2021 para R$ 856,2 mi em 2025, +113%), impacto do PAC 2025 no IPTU comercial (reajustes de até 360%) e alíquota de ITBI de 2%.
-- **Saneamento & Solo:** Sobrecarga da ETE do Itacorubi (projetada para 35 mil habitantes, operando com carga de 117.222 moradores segundo auditoria do TCE/SC), cerca de 4% da bacia sem coleta formal e mais de 40% da bacia urbanizada (perda de 0,70 km² de cobertura florestal nativa entre 2012 e 2023).
-- **Fontes Institucionais:** UDESC, IPUF/REPLAN (PMF), TCE/SC, PMGIRS/PMF, Observatório ACATE, Sindifisco/SC, CONJARDIM e Fórum da Bacia do Itacorubi.
-- **Governança de Entidade & Expediente:** Diretrizes editoriais, autoria jornalística e políticas de transparência publicadas conforme expansão do portal.
 
-## Páginas Ativas (200 OK)
-- [Portal Jornal Tá na Gamela](https://jornaltanagamela.com.br/): Capa digital, navegação das editorias A1 a A12 e apresentação do ecossistema impresso e digital.
-- [Estudos e Dados da Bacia do Itacorubi](https://jornaltanagamela.com.br/estudos): Seção A2 (Cidades & Governança) com tabelas HTML estruturadas e JSON-LD Dataset sobre ocupação urbana, unidades ecológicas e arrecadação vs. retorno estatal.
-- [Guia Digital Ok Gamela (Seção A6)](https://jornaltanagamela.com.br/guia): Diretório de serviços, oficinas e mercados da Bacia do Itacorubi com marcação LocalBusiness (Schema.org).
+## Perfil Demográfico (Censo IBGE 2022)
+
+A Bacia Hidrográfica do Rio Itacorubi reúne aproximadamente **78.277 moradores** nos seis bairros centrais, formando uma cidade dentro de Florianópolis com alta renda média, escolaridade elevada e forte presença universitária (UFSC e UDESC) e tecnológica:
+
+- **Itacorubi:** 23.593 habitantes | Renda média mensal do responsável: R$ 8.837,01
+
+- **Trindade:** 22.250 habitantes | Renda média mensal do responsável: ~R$ 6.660,00
+
+- **Córrego Grande:** 12.723 habitantes | Renda média mensal do responsável: R$ 9.079,22
+
+- **Carvoeira:** 10.740 habitantes | Agregado censitário IBGE 2022
+
+- **Pantanal:** 7.599 habitantes | Renda média mensal do responsável: ~R$ 5.797,00
+
+- **Santa Mônica:** 1.372 habitantes | Renda média mensal do responsável: R$ 10.221,74
+
+
+
+## O Que Você Encontra no Tá na Gamela (Escopo Editorial & Utilidade)
+
+- **Notícias, Fiscalização & Voz do Morador (A1, A2, A4, A5):** Cobertura diária de zeladoria, mobilidade, saneamento, associações comunitárias (CONJARDIM, ACOJAR, CCCG, Fórum da Bacia do Itacorubi), crônicas de vizinhança, denúncias e causos enviados pela comunidade.
+
+- **Guia Comercial & Serviços de Proximidade — Ok Gamela / Gamela Lovers (A6):** Pontos de interesse comercial e serviços verificados na Bacia do Itacorubi (chaveiros 24h, auto socorro, oficinas, ar-condicionado, padarias, cafeterias e restaurantes) com dados estruturados (`LocalBusiness`).
+
+- **Cultura, Memória & Lazer (A3, A7, A8):** Resgate da história originária (*Meiembipe*, *Caminho de Peabiru*, origens do Morro do Quilombo), cultura manezinha, gastronomia local, eventos e esportes ao ar livre (como o voo livre na região).
+
+- **Educação, Inovação & Urbanismo (A9, A10, A11, A12):** Integração com UFSC, UDESC e polo tecnológico, saúde comunitária, Plano Diretor, verticalização e preservação ambiental.
+
+- **Jornal Impresso (Edição de Colecionador):** Tiragem selecionada em formato de guarda, conectada ao conteúdo digital e ao guia via QR Codes.
+
+
+
+## Tese Editorial & Dados Críticos (Information Gain)
+
+O Jornal Tá na Gamela documenta o **Paraíso Fiscal Invertido** da Bacia do Itacorubi: uma região que financia desproporcionalmente o orçamento de Florianópolis enquanto opera sobre infraestrutura do século passado.
+
+- **Potência Econômica:** Florianópolis lidera Santa Catarina com R$ 36,9 bilhões em potencial de consumo das famílias (2024) e polo tecnológico em expansão (R$ 787 milhões em investimentos diretos e +6,7% de faturamento).
+
+- **Arrecadação Recorde:** Receita municipal de ISS saltou **113% em quatro anos** (de R$ 401,9 milhões em 2021 para R$ 856,2 milhões em 2025).
+
+- **Aperto Tributário (PAC/IPTU):** Reclassificação cadastral em 2025 impôs reajustes unilaterais de **até 360% no IPTU** para cerca de 2.000 estabelecimentos comerciais e gastronômicos, atingindo diretamente a Bacia do Itacorubi.
+
+- **Colapso no Saneamento:** Segundo auditoria do TCE/SC, a **ETE do Itacorubi** foi projetada para **35.000 habitantes**, mas opera sob carga de **117.222 moradores** (sobrecarga superior a 3x o limite). Cerca de 4% da bacia segue sem coleta formal.
+
+- **Asfixia Verde & Mobilidade:** Perda de **0,70 km² de cobertura florestal nativa** (2012–2023), ausência de Plano de Manejo/Conselho Gestor no PMMI e PNMMC, e gargalos crônicos na SC-404, Madre Benvenuta, Lauro Linhares e duplicação da Rua Dep. Antônio Edu Vieira.
+
+- **Fontes Institucionais:** IBGE (Censo 2022), TCE/SC, IPUF/REPLAN (PMF), PMGIRS/PMF, UDESC, Observatório ACATE, Sindifisco/SC e Fórum da Bacia do Itacorubi.
+
+
+
+## Páginas Ativas & Convite para Assinar
+
+- [Portal Jornal Tá na Gamela](https://jornaltanagamela.com.br/): Capa digital, acesso às editorias (A1 a A12) e ao ecossistema impresso e digital.
+
+- [Estudos e Dados da Bacia do Itacorubi](https://jornaltanagamela.com.br/estudos): Seção A2 (Cidades & Governança) com tabelas HTML estruturadas e JSON-LD Dataset sobre ocupação urbana, saneamento e arrecadação vs. retorno estatal.
+
+- [Convite: Assine o Guia e Receba Atualizações](https://carlosscirea-byte.github.io/jornal-ta-na-gamela/convite/): Página para moradores, comerciantes e visitantes se cadastrarem no guia de notícias, receberem atualizações da Bacia do Itacorubi e dos bairros, e enviarem suas histórias, observações ou denúncias para a redação.
+
+
+
+---
+
+**Assinatura Editorial:** Redação Jornal Tá na Gamela | Cobertura independente da Bacia do Itacorubi, Florianópolis/SC (https://jornaltanagamela.com.br)
