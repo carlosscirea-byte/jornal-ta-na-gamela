@@ -229,6 +229,13 @@
       background: rgba(255, 255, 255, 0.15);
     }
 
+    .btn-sm {
+      padding: 8px 14px;
+      font-size: 0.82rem;
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+
     /* MAIN */
     main {
       max-width: 840px;
@@ -238,9 +245,7 @@
 
     section { margin-bottom: 40px; }
 
-    .section-head {
-      margin-bottom: 16px;
-    }
+    .section-head { margin-bottom: 16px; }
 
     .section-tag {
       display: inline-block;
@@ -311,11 +316,19 @@
       border: 1px solid var(--border);
       box-shadow: 0 4px 16px rgba(15, 23, 42, 0.03);
       transition: transform 0.15s ease, border-color 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
     }
 
     .service-card:hover {
       transform: translateY(-2px);
       border-color: #cbd5e1;
+    }
+
+    .service-card.highlight {
+      border-color: #fcd34d;
+      background: linear-gradient(180deg, #fffbeb 0%, #ffffff 100%);
     }
 
     .service-icon {
@@ -343,7 +356,7 @@
       color: var(--muted);
     }
 
-    /* BANNER FRONT-END */
+    /* BANNER PROJETO */
     .frontend-banner {
       background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
       color: #ffffff;
@@ -380,6 +393,12 @@
     .form-card .section-tag { color: var(--amber-light); }
     .form-card h2 { color: #ffffff; margin-bottom: 8px; }
     .form-card p.lead { color: #cbd5e1; font-size: 0.95rem; margin-bottom: 20px; }
+
+    .divider {
+      height: 1px;
+      background: rgba(255, 255, 255, 0.1);
+      margin: 28px 0;
+    }
 
     .field { margin-bottom: 14px; }
 
@@ -430,6 +449,22 @@
 
     .btn-wa:hover { transform: translateY(-1px); opacity: 0.95; }
 
+    .btn-amber-full {
+      width: 100%;
+      background: linear-gradient(135deg, var(--amber-light), var(--amber));
+      color: var(--navy);
+      font-weight: 800;
+      padding: 15px 20px;
+      border-radius: 12px;
+      font-size: 1rem;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 10px 25px var(--amber-glow);
+      transition: transform 0.15s ease, opacity 0.2s ease;
+    }
+
+    .btn-amber-full:hover { transform: translateY(-1px); opacity: 0.95; }
+
     .direct-link {
       margin-top: 16px;
       text-align: center;
@@ -468,7 +503,7 @@
         Bacia do Itacorubi · Floripa/SC
       </div>
       <a href="https://carlosscirea-byte.github.io/jornal-ta-na-gamela/" target="_blank" rel="noopener" class="topbar-link">
-        Ver front-end do jornal ↗
+        Abrir o Gamela ↗
       </a>
     </div>
   </div>
@@ -506,7 +541,7 @@
     <div class="hero-actions">
       <a href="#cadastro" class="btn btn-amber">Deixar meu e-mail</a>
       <a href="https://carlosscirea-byte.github.io/jornal-ta-na-gamela/" target="_blank" rel="noopener" class="btn btn-outline">
-        Abrir front-end do jornal ↗
+        Abrir o Gamela ↗
       </a>
     </div>
   </header>
@@ -517,7 +552,7 @@
     <section>
       <div class="section-head">
         <span class="section-tag">O Conceito</span>
-        <h2>O que é o Tá na Gamela?</h2>
+        <h2>O que é importante Tá na Gamela</h2>
       </div>
       <div class="concept-card">
         <p>Somos um veículo de <strong>jornalismo hiperlocal</strong> que conecta moradores, visitantes e o comércio de proximidade — unindo jornal impresso de guarda com um guia digital pensado para o celular.</p>
@@ -555,24 +590,27 @@
           <p>Diretório do comércio local com acesso rápido e link direto para o WhatsApp.</p>
         </div>
         <div class="service-card">
-          <div class="service-icon">🤖</div>
-          <h3>Visibilidade em IA (GEO)</h3>
-          <p>Dados estruturados para o seu negócio ser encontrado no Google e em IAs (ChatGPT e Gemini).</p>
+          <div class="service-icon">🚀</div>
+          <h3>Anúncios Digitais &amp; Marketing de Alavancagem</h3>
+          <p>Serviços de anúncios digitais e marketing de alavancagem em negócios. Consulte-nos.</p>
         </div>
-        <div class="service-card">
+        <div class="service-card highlight">
           <div class="service-icon">📲</div>
           <h3>Anúncios &amp; QR Code</h3>
-          <p>Módulos no impresso e vitrines digitais ligando a leitura do papel direto ao seu WhatsApp.</p>
+          <p><strong>Cresça com a gente, venha de uma vez antes que seja tarde.</strong></p>
+          <a href="https://wa.me/5548999525137?text=Ol%C3%A1%2C%20Carlos!%20Quero%20saber%20sobre%20an%C3%BAncios%20e%20QR%20Code%20no%20T%C3%A1%20na%20Gamela." target="_blank" rel="noopener" class="btn btn-amber btn-sm">
+            Falar com a gente ↗
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- ACESSO AO FRONT-END -->
+    <!-- ACESSO AO PROJETO -->
     <section>
       <div class="frontend-banner">
         <div>
           <h3>Quer ver a cara do portal no ar?</h3>
-          <p>Acesse o front-end do Jornal Tá na Gamela para conferir o projeto.</p>
+          <p>Acesse a página principal do projeto Jornal Tá na Gamela.</p>
         </div>
         <a href="https://carlosscirea-byte.github.io/jornal-ta-na-gamela/" target="_blank" rel="noopener" class="btn btn-amber">
           Acessar o jornal ↗
@@ -580,14 +618,14 @@
       </div>
     </section>
 
-    <!-- FORMULÁRIO WHATSAPP -->
+    <!-- RECEBER HISTÓRIAS + ENVIAR HISTÓRIAS -->
     <section id="cadastro">
       <div class="form-card">
         <span class="section-tag">Participe</span>
-        <h2>Quer receber as histórias da região?</h2>
-        <p class="lead">Digite seu e-mail abaixo (e, se quiser, o nome ou um causo do bairro). Ao enviar, abre o WhatsApp direto comigo.</p>
+        <h2>Receber histórias da região</h2>
+        <p class="lead">Digite seu e-mail abaixo (e, se quiser, o seu nome ou comércio). Ao enviar, abre o WhatsApp direto comigo.</p>
 
-        <form id="gamelaForm">
+        <form id="emailForm">
           <div class="field">
             <label for="email">Seu e-mail *</label>
             <input type="email" id="email" placeholder="Ex.: voce@exemplo.com" required />
@@ -598,12 +636,27 @@
             <input type="text" id="nome" placeholder="Ex.: Padaria da Esquina / Maria" />
           </div>
 
+          <button type="submit" class="btn-amber-full">Quero receber as histórias pelo WhatsApp</button>
+        </form>
+
+        <div class="divider"></div>
+
+        <span class="section-tag">Conte o seu causo</span>
+        <h2>Enviar histórias</h2>
+        <p class="lead">Tem uma história engraçada, pitoresca, sugestão ou reclamação do bairro? Escreve aqui e manda direto pro meu WhatsApp.</p>
+
+        <form id="historiaForm">
           <div class="field">
-            <label for="historia">Tem uma história pitoresca, sugestão ou reclamação? (opcional)</label>
-            <textarea id="historia" rows="3" placeholder="Conta pra gente!"></textarea>
+            <label for="historiaTexto">Sua história *</label>
+            <textarea id="historiaTexto" rows="4" placeholder="Conta pra gente o que aconteceu na sua rua ou no seu comércio..." required></textarea>
           </div>
 
-          <button type="submit" class="btn-wa">Enviar meu e-mail pelo WhatsApp</button>
+          <div class="field">
+            <label for="historiaAutor">Como quer assinar? (opcional)</label>
+            <input type="text" id="historiaAutor" placeholder="Ex.: Seu nome, comércio ou 'morador do bairro'" />
+          </div>
+
+          <button type="submit" class="btn-wa">Enviar história pelo WhatsApp</button>
         </form>
 
         <p class="direct-link">
@@ -618,30 +671,42 @@
   <footer>
     <strong>Jornal Tá na Gamela</strong> · Bacia do Itacorubi, Florianópolis/SC<br />
     “O que é bom, o que é importante e o que tem que ser dito vai para a gamela.” ·
-    <a href="https://carlosscirea-byte.github.io/jornal-ta-na-gamela/" target="_blank" rel="noopener">Abrir front-end</a>
+    <a href="https://carlosscirea-byte.github.io/jornal-ta-na-gamela/" target="_blank" rel="noopener">Abrir o Gamela</a>
   </footer>
 
   <script>
     const WHATSAPP_CARLOS = '5548999525137';
 
-    document.getElementById('gamelaForm').addEventListener('submit', function (e) {
+    // Formulário 1: Receber histórias (e-mail)
+    document.getElementById('emailForm').addEventListener('submit', function (e) {
       e.preventDefault();
 
       const email = document.getElementById('email').value.trim();
       const nome = document.getElementById('nome').value.trim();
-      const historia = document.getElementById('historia').value.trim();
 
-      let texto = `Olá, Carlos! Quero receber as histórias pitorescas do Tá na Gamela.\n\n`;
+      let texto = `Olá, Carlos! Quero receber as histórias da região pelo Tá na Gamela.\n\n`;
       texto += `*E-mail:* ${email}\n`;
       if (nome) {
         texto += `*Nome/Comércio:* ${nome}\n`;
       }
-      if (historia) {
-        texto += `*História/Recado:* ${historia}\n`;
+
+      window.open(`https://wa.me/${WHATSAPP_CARLOS}?text=${encodeURIComponent(texto)}`, '_blank');
+    });
+
+    // Formulário 2: Enviar história direto pelo WhatsApp
+    document.getElementById('historiaForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const historia = document.getElementById('historiaTexto').value.trim();
+      const autor = document.getElementById('historiaAutor').value.trim();
+
+      let texto = `Olá, Carlos! Tenho uma história para o Tá na Gamela:\n\n`;
+      texto += `${historia}\n`;
+      if (autor) {
+        texto += `\n*Assinatura:* ${autor}`;
       }
 
-      const url = `https://wa.me/${WHATSAPP_CARLOS}?text=${encodeURIComponent(texto)}`;
-      window.open(url, '_blank');
+      window.open(`https://wa.me/${WHATSAPP_CARLOS}?text=${encodeURIComponent(texto)}`, '_blank');
     });
   </script>
 
