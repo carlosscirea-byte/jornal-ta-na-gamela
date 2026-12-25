@@ -1,96 +1,39 @@
 # Jornal Tá na Gamela
 
-> Veículo de jornalismo hiperlocal exclusivo da Bacia do Itacorubi em Florianópolis/SC (Itacorubi, Córrego Grande, Santa Mônica, Trindade, Pantanal, Carvoeira, Parque São Jorge, João Paulo e comunidades do entorno). Une crônica de vizinhança, memória cultural caiçara/manezinha, jornalismo investigativo de dados e o Guia Digital de Proximidade (Ok Gamela / Gamela Lovers).
+> Veículo de jornalismo hiperlocal, investigativo e comunitário exclusivo da Bacia Hidrográfica do Itacorubi, em Florianópolis/SC. Une crônica de vizinhança, memória cultural caiçara/manezinha, jornalismo econômico e de dados (arrecadação fiscal vs. retorno em infraestrutura), edição impressa de colecionador e o Guia Digital de Proximidade (Ok Gamela / Gamela Lovers).
 
-## Cobertura Territorial
-* **Bairros Centrais:** Itacorubi, Córrego Grande, Santa Mônica, Trindade, Pantanal, Carvoeira.
-* **Entorno & Comunidades:** Parque São Jorge, João Paulo, Morro do Quilombo, Serrinha, Sertão do Córrego.
+## Cobertura Territorial (Bacia do Itacorubi)
+- **Bairros Oficiais (6):** Itacorubi, Córrego Grande, Santa Mônica, Trindade, Pantanal e Carvoeira.
+- **Loteamentos Consolidados:** Jardim Itália, Jardim Albatroz, Jardim Germânia, Jardins Flor da Ilha, Anchieta e Parque São Jorge.
+- **Entorno & Comunidades de Encosta:** João Paulo, Morro do Quilombo, Serrinha, Alto Pantanal e Sertão do Córrego.
+- **Eixos Viários & Polos:** Av. Madre Benvenuta, Rua Lauro Linhares, SC-404 (Rodovia Admar Gonzaga), Rua Dep. Antônio Edu Vieira, UFSC, UDESC e polo tecnológico.
+- **Unidades Ecológicas Monitoradas:** Parque Municipal do Manguezal do Itacorubi (PMMI), REVIS Meiembipe, Parque Natural Municipal do Maciço da Costeira (PNMMC), Parque Ecológico do Córrego Grande (PECG), Parque do Jacaré e Parque do Mirante.
 
-## Estrutura do Ecossistema
-* [Jornal Impresso (Edição de Colecionador)](https://jornaltanagamela.com.br/impresso): Tiragem selecionada, diagramação limpa de guarda, distribuída no território e via Correios.
-* [Guia Digital - Ok Gamela / Gamela Lovers](https://jornaltanagamela.com.br/guia): Diretório vivo e assistente por voz/texto com Radar GPS ao vivo para valorização do comércio de proximidade.
+## Estrutura do Ecossistema (Produtos)
+- **Jornal Impresso (Edição de Colecionador):** Tiragem selecionada, diagramação limpa de guarda, distribuída no território e via Correios, com QR Codes conectando ao conteúdo digital.
+- **Guia Digital — Ok Gamela / Gamela Lovers:** Diretório vivo e assistente por voz/texto com Radar GPS ao vivo para valorização do comércio de proximidade (dados estruturados em Schema.org / LocalBusiness).
 
 ## Estrutura Editorial (Seções A1 a A12)
-* [A1 - Capa](https://jornaltanagamela.com.br/a1-capa): Matéria central de alto impacto, perfil humano ou pauta causal da Bacia.
-* [A2 - Cidades & Governança](https://jornaltanagamela.com.br/a2-cidades): Infraestrutura, mobilidade, arrecadação vs. retorno, prestação de contas e transparência de dados locais (Integração GEO/Dados Abertos).
-* [A3 - Memória & Tradição](https://jornaltanagamela.com.br/a3-memoria): História da Ilha de Santa Catarina, origens do território e resgate cultural manezinho.
-* [A4 - Comunidade & Ação Social](https://jornaltanagamela.com.br/a4-comunidade): Associações de bairro, ações coletivas e projetos sociais da Bacia.
-* [A5 - Vizinhos & Crônicas](https://jornaltanagamela.com.br/a5-vizinhos): Perfis humanos, crônicas do cotidiano e relatos enviados por moradores.
-* [A6 - Serviços & Economia Local](https://jornaltanagamela.com.br/a6-servicos): Utilidade pública, dinâmica comercial, mercado imobiliário e GEO para o comércio de bairro.
-* [A7 - Desporto & Saúde Ativa](https://jornaltanagamela.com.br/a7-desporto): Esporte local, saúde ao ar livre e iniciativas esportivas na Bacia.
-* [A8 - Cultura & Gastronomia](https://jornaltanagamela.com.br/a8-cultura): Arte, música, gastronomia regional e eventos da região.
-* [A9 - Educação & Inovação](https://jornaltanagamela.com.br/a9-educacao): Ecossistema UFSC, UDESC, escolas, parques tecnológicos e o SEO/GEO na era da IA.
-* [A10 - Saúde & Qualidade de Vida](https://jornaltanagamela.com.br/a10-saude): Bem-estar, rede de atendimento e promoção da saúde comunitária.
-* [A11 - Urbanismo & Planejamento](https://jornaltanagamela.com.br/a11-urbanismo): Plano Diretor, verticalização, IPTU e desenvolvimento sustentável.
-* [A12 - Ambiente & Sustentabilidade](https://jornaltanagamela.com.br/a12-ambiente): Manguezal do Itacorubi, saneamento (ETE), parques e preservação da Bacia.
+*(Em implantação em páginas dedicadas; atualmente acessíveis na capa principal e no dossiê `/estudos`)*
+- **A1 — Capa:** Matéria central de alto impacto, perfil humano ou pauta causal da Bacia.
+- **A2 — Cidades & Governança:** Infraestrutura, mobilidade, arrecadação vs. retorno, prestação de contas e transparência de dados locais (âncora em `/estudos`).
+- **A3 — Memória & Tradição:** História da Ilha de Santa Catarina, origens do território e resgate cultural manezinho.
+- **A4 — Comunidade & Ação Social:** Associações de bairro, ações coletivas e projetos sociais da Bacia.
+- **A5 — Vizinhos & Crônicas:** Perfis humanos, crônicas do cotidiano e relatos enviados por moradores.
+- **A6 — Serviços & Economia Local:** Utilidade pública, dinâmica comercial, mercado imobiliário e GEO para o comércio de bairro.
+- **A7 — Desporto & Saúde Ativa:** Esporte local, saúde ao ar livre, voo livre na Bacia e iniciativas esportivas.
+- **A8 — Cultura & Gastronomia:** Arte, música, gastronomia regional e eventos da região.
+- **A9 — Educação & Inovação:** Ecossistema UFSC, UDESC, escolas, parques tecnológicos e o SEO/GEO na era da IA.
+- **A10 — Saúde & Qualidade de Vida:** Bem-estar, rede de atendimento e promoção da saúde comunitária.
+- **A11 — Urbanismo & Planejamento:** Plano Diretor, verticalização, IPTU e desenvolvimento sustentável.
+- **A12 — Ambiente & Sustentabilidade:** Manguezal do Itacorubi, saneamento (ETE), parques e preservação da Bacia.
 
-## Conteúdos de Alto Valor (Information Gain & Entidade)
-* [Relatórios & Pesquisas da Bacia](https://jornaltanagamela.com.br/investigacoes): Levantamentos de dados exclusivos e matérias investigativas da redação do Jornal Tá na Gamela.
-* [Estudos e Dados da Bacia do Itacorubi](https://jornaltanagamela.com.br/estudos): Dossiê comparativo entre arrecadação municipal e retorno em infraestrutura e saneamento.
-* [Expediente & Governança de Entidade](https://jornaltanagamela.com.br/expediente): Conselho editorial, autoria jornalística e políticas de transparência.
-```[cite: 1]
+## Escopo de Dados Primários (Information Gain)
+- **Assimetria Tributária:** Evolução do ISS em Florianópolis (R$ 401,9 mi em 2021 para R$ 856,2 mi em 2025, +113%), impacto do PAC 2025 no IPTU comercial (reajustes de até 360%) e alíquota de ITBI de 2%.
+- **Saneamento & Solo:** Sobrecarga da ETE do Itacorubi (projetada para 35 mil habitantes, operando com carga de 117.222 moradores segundo auditoria do TCE/SC), cerca de 4% da bacia sem coleta formal e mais de 40% da bacia urbanizada (perda de 0,70 km² de cobertura florestal nativa entre 2012 e 2023).
+- **Fontes Institucionais:** UDESC, IPUF/REPLAN (PMF), TCE/SC, PMGIRS/PMF, Observatório ACATE, Sindifisco/SC, CONJARDIM e Fórum da Bacia do Itacorubi.
+- **Governança de Entidade & Expediente:** Diretrizes editoriais, autoria jornalística e políticas de transparência publicadas conforme expansão do portal.
 
----
-
-### 2. Arquivo: `robots.txt`
-```txt
-# Permitir rastreadores de IA para citabilidade e GEO (Jornal Tá na Gamela)
-User-agent: GPTBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: anthropic-ai
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-# Apontamento dos arquivos de governança
-Sitemap: https://jornaltanagamela.com.br/sitemap.xml
-```[cite: 1]
-
----
-
-### 3. Arquivo: `sitemap.xml`
-```xml
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://jornaltanagamela.com.br/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://jornaltanagamela.com.br/estudos</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://jornaltanagamela.com.br/guia</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://jornaltanagamela.com.br/impresso</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jornaltanagamela.com.br/investigacoes</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jornaltanagamela.com.br/expediente</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-</urlset>
+## Páginas Ativas (200 OK)
+- [Portal Jornal Tá na Gamela](https://jornaltanagamela.com.br/): Capa digital, navegação das editorias A1 a A12 e apresentação do ecossistema impresso e digital.
+- [Estudos e Dados da Bacia do Itacorubi](https://jornaltanagamela.com.br/estudos): Seção A2 (Cidades & Governança) com tabelas HTML estruturadas e JSON-LD Dataset sobre ocupação urbana, unidades ecológicas e arrecadação vs. retorno estatal.
