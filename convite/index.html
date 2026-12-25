@@ -20,35 +20,38 @@
       --bg: #f1f5f9;
       --surface: #ffffff;
       --text: #0f172a;
-      --muted: #64748b;
+      --muted: #475569;
       --border: #e2e8f0;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
-    html { scroll-behavior: smooth; }
+    html {
+      scroll-behavior: smooth;
+      font-size: 17px;
+    }
 
     body {
       font-family: 'Plus Jakarta Sans', sans-serif;
       background-color: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.65;
       -webkit-font-smoothing: antialiased;
     }
 
     /* TOP BAR */
     .topbar {
-      background: rgba(11, 18, 32, 0.92);
+      background: rgba(11, 18, 32, 0.94);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      padding: 10px 20px;
+      padding: 12px 24px;
       position: sticky;
       top: 0;
       z-index: 50;
     }
 
     .topbar-inner {
-      max-width: 880px;
+      max-width: 980px;
       margin: 0 auto;
       display: flex;
       align-items: center;
@@ -57,7 +60,7 @@
     }
 
     .topbar-brand {
-      font-size: 0.78rem;
+      font-size: 0.85rem;
       font-weight: 700;
       letter-spacing: 0.08em;
       text-transform: uppercase;
@@ -68,22 +71,22 @@
     }
 
     .topbar-dot {
-      width: 8px;
-      height: 8px;
+      width: 9px;
+      height: 9px;
       border-radius: 50%;
       background: var(--amber);
       box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.2);
     }
 
     .topbar-link {
-      font-size: 0.8rem;
+      font-size: 0.88rem;
       font-weight: 700;
       color: var(--amber-light);
       text-decoration: none;
-      padding: 6px 12px;
+      padding: 7px 14px;
       border-radius: 999px;
-      border: 1px solid rgba(251, 191, 36, 0.35);
-      background: rgba(245, 158, 11, 0.08);
+      border: 1px solid rgba(251, 191, 36, 0.4);
+      background: rgba(245, 158, 11, 0.1);
       transition: all 0.2s;
       white-space: nowrap;
     }
@@ -100,7 +103,7 @@
         radial-gradient(circle at 80% 0%, rgba(56, 189, 248, 0.12), transparent 40%),
         linear-gradient(160deg, #0b1220 0%, #14223d 100%);
       color: #ffffff;
-      padding: 52px 20px 64px;
+      padding: 58px 20px 68px;
       text-align: center;
       position: relative;
       overflow: hidden;
@@ -121,23 +124,23 @@
       display: inline-flex;
       flex-direction: column;
       align-items: center;
-      padding: 18px 28px;
-      border-radius: 20px;
+      padding: 20px 32px;
+      border-radius: 22px;
       background: rgba(255, 255, 255, 0.05);
       border: 1px solid rgba(255, 255, 255, 0.14);
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.1);
-      margin-bottom: 22px;
+      margin-bottom: 24px;
     }
 
     .logo-row {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 16px;
     }
 
     .logo-emblem {
-      width: 54px;
-      height: 54px;
+      width: 60px;
+      height: 60px;
       flex-shrink: 0;
     }
 
@@ -148,17 +151,17 @@
 
     .logo-wordmark .kicker {
       display: block;
-      font-size: 0.68rem;
+      font-size: 0.74rem;
       font-weight: 800;
       letter-spacing: 0.22em;
       text-transform: uppercase;
       color: var(--amber-light);
-      margin-bottom: 4px;
+      margin-bottom: 5px;
     }
 
     .logo-wordmark .brand {
       font-family: 'Playfair Display', serif;
-      font-size: clamp(1.9rem, 5.5vw, 2.7rem);
+      font-size: clamp(2.2rem, 6vw, 3.1rem);
       font-weight: 900;
       color: #ffffff;
       letter-spacing: -0.02em;
@@ -170,30 +173,31 @@
     }
 
     .logo-sub {
-      margin-top: 10px;
-      padding-top: 8px;
+      margin-top: 12px;
+      padding-top: 9px;
       width: 100%;
-      border-top: 1px solid rgba(255, 255, 255, 0.12);
-      font-size: 0.72rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      font-size: 0.78rem;
       font-weight: 600;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: #94a3b8;
+      color: #cbd5e1;
     }
 
     header p.hero-desc {
-      max-width: 560px;
-      margin: 0 auto 28px;
-      font-size: 1.05rem;
+      max-width: 640px;
+      margin: 0 auto 30px;
+      font-size: 1.18rem;
       color: #e2e8f0;
       font-weight: 400;
+      line-height: 1.6;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 12px;
+      gap: 14px;
     }
 
     .btn {
@@ -203,9 +207,9 @@
       gap: 8px;
       font-weight: 700;
       text-decoration: none;
-      padding: 14px 24px;
+      padding: 15px 28px;
       border-radius: 12px;
-      font-size: 0.96rem;
+      font-size: 1.02rem;
       transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease;
       border: none;
       cursor: pointer;
@@ -222,34 +226,38 @@
     .btn-outline {
       background: rgba(255, 255, 255, 0.08);
       color: #ffffff;
-      border: 1px solid rgba(255, 255, 255, 0.25);
+      border: 1px solid rgba(255, 255, 255, 0.28);
     }
 
     .btn-outline:hover {
-      background: rgba(255, 255, 255, 0.15);
+      background: rgba(255, 255, 255, 0.16);
     }
 
-    .btn-sm {
-      padding: 8px 14px;
-      font-size: 0.82rem;
-      border-radius: 8px;
-      margin-top: 10px;
+    .btn-card {
+      width: 100%;
+      padding: 11px 16px;
+      font-size: 0.92rem;
+      border-radius: 10px;
+      margin-top: auto;
+      background: linear-gradient(135deg, #22c55e, var(--green));
+      color: #ffffff;
+      box-shadow: 0 6px 18px rgba(22, 163, 74, 0.22);
     }
 
     /* MAIN */
     main {
-      max-width: 840px;
+      max-width: 960px;
       margin: 0 auto;
-      padding: 36px 20px 64px;
+      padding: 42px 20px 68px;
     }
 
-    section { margin-bottom: 40px; }
+    section { margin-bottom: 46px; }
 
-    .section-head { margin-bottom: 16px; }
+    .section-head { margin-bottom: 18px; }
 
     .section-tag {
       display: inline-block;
-      font-size: 0.72rem;
+      font-size: 0.8rem;
       font-weight: 800;
       letter-spacing: 0.12em;
       text-transform: uppercase;
@@ -259,7 +267,7 @@
 
     h2 {
       font-family: 'Playfair Display', serif;
-      font-size: 1.75rem;
+      font-size: clamp(1.85rem, 4vw, 2.25rem);
       color: var(--navy);
       line-height: 1.2;
     }
@@ -267,37 +275,38 @@
     /* CONCEPT CARD */
     .concept-card {
       background: var(--surface);
-      border-radius: 16px;
-      padding: 26px;
+      border-radius: 18px;
+      padding: 30px;
       border: 1px solid var(--border);
       box-shadow: 0 8px 30px rgba(15, 23, 42, 0.05);
+      font-size: 1.06rem;
     }
 
     .lema {
-      margin-top: 16px;
-      padding: 14px 18px;
+      margin-top: 18px;
+      padding: 16px 20px;
       background: #fffbeb;
       border: 1px solid #fde68a;
-      border-left: 4px solid var(--amber);
+      border-left: 5px solid var(--amber);
       border-radius: 10px;
       font-weight: 700;
       color: #78350f;
-      font-size: 0.98rem;
+      font-size: 1.12rem;
     }
 
     .bairros {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 16px;
+      gap: 9px;
+      margin-top: 18px;
     }
 
     .bairros span {
       background: #f1f5f9;
-      color: #334155;
-      font-size: 0.78rem;
+      color: #1e293b;
+      font-size: 0.88rem;
       font-weight: 600;
-      padding: 5px 11px;
+      padding: 6px 13px;
       border-radius: 999px;
       border: 1px solid var(--border);
     }
@@ -305,20 +314,22 @@
     /* SERVICES GRID */
     .services-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 14px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
     }
 
     .service-card {
       background: var(--surface);
-      border-radius: 14px;
-      padding: 20px;
+      border-radius: 16px;
+      padding: 24px;
       border: 1px solid var(--border);
-      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.03);
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
       transition: transform 0.15s ease, border-color 0.2s ease;
       display: flex;
       flex-direction: column;
       align-items: flex-start;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
 
     .service-card:hover {
@@ -332,51 +343,55 @@
     }
 
     .service-icon {
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
       background: #fffbeb;
       border: 1px solid #fde68a;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.05rem;
-      margin-bottom: 12px;
+      font-size: 1.2rem;
+      margin-bottom: 14px;
     }
 
     .service-card h3 {
-      font-size: 1rem;
-      font-weight: 700;
+      font-size: 1.18rem;
+      font-weight: 800;
       color: var(--navy);
-      margin-bottom: 6px;
+      margin-bottom: 8px;
+      line-height: 1.3;
     }
 
     .service-card p {
-      font-size: 0.9rem;
+      font-size: 0.98rem;
       color: var(--muted);
+      margin-bottom: 18px;
     }
 
     /* BANNER PROJETO */
     .frontend-banner {
       background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
       color: #ffffff;
-      border-radius: 16px;
-      padding: 22px 24px;
+      border-radius: 18px;
+      padding: 26px 28px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 18px;
       border: 1px solid #334155;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
 
     .frontend-banner h3 {
-      font-size: 1.08rem;
+      font-size: 1.28rem;
       margin-bottom: 4px;
     }
 
     .frontend-banner p {
-      font-size: 0.88rem;
+      font-size: 1rem;
       color: #cbd5e1;
     }
 
@@ -384,41 +399,43 @@
     .form-card {
       background: var(--navy);
       color: #ffffff;
-      border-radius: 20px;
-      padding: 32px 24px;
+      border-radius: 22px;
+      padding: 36px 28px;
       box-shadow: 0 20px 45px rgba(11, 18, 32, 0.22);
       border: 1px solid rgba(255, 255, 255, 0.08);
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
 
     .form-card .section-tag { color: var(--amber-light); }
     .form-card h2 { color: #ffffff; margin-bottom: 8px; }
-    .form-card p.lead { color: #cbd5e1; font-size: 0.95rem; margin-bottom: 20px; }
+    .form-card p.lead { color: #cbd5e1; font-size: 1.04rem; margin-bottom: 22px; }
 
     .divider {
       height: 1px;
-      background: rgba(255, 255, 255, 0.1);
-      margin: 28px 0;
+      background: rgba(255, 255, 255, 0.12);
+      margin: 32px 0;
     }
 
-    .field { margin-bottom: 14px; }
+    .field { margin-bottom: 16px; }
 
     .field label {
       display: block;
-      font-size: 0.85rem;
+      font-size: 0.96rem;
       font-weight: 600;
       margin-bottom: 6px;
-      color: #e2e8f0;
+      color: #f1f5f9;
     }
 
     .field input,
     .field textarea {
       width: 100%;
-      padding: 13px 15px;
+      padding: 14px 16px;
       border-radius: 10px;
       border: 1px solid #2b3a55;
       background: var(--navy-soft);
       color: #ffffff;
-      font-size: 0.95rem;
+      font-size: 1rem;
       font-family: inherit;
       transition: border-color 0.2s, box-shadow 0.2s;
     }
@@ -438,9 +455,9 @@
       background: linear-gradient(135deg, #22c55e, var(--green));
       color: #ffffff;
       font-weight: 800;
-      padding: 15px 20px;
+      padding: 16px 22px;
       border-radius: 12px;
-      font-size: 1rem;
+      font-size: 1.05rem;
       border: none;
       cursor: pointer;
       box-shadow: 0 10px 25px rgba(22, 163, 74, 0.28);
@@ -454,9 +471,9 @@
       background: linear-gradient(135deg, var(--amber-light), var(--amber));
       color: var(--navy);
       font-weight: 800;
-      padding: 15px 20px;
+      padding: 16px 22px;
       border-radius: 12px;
-      font-size: 1rem;
+      font-size: 1.05rem;
       border: none;
       cursor: pointer;
       box-shadow: 0 10px 25px var(--amber-glow);
@@ -466,10 +483,10 @@
     .btn-amber-full:hover { transform: translateY(-1px); opacity: 0.95; }
 
     .direct-link {
-      margin-top: 16px;
+      margin-top: 20px;
       text-align: center;
-      font-size: 0.86rem;
-      color: #94a3b8;
+      font-size: 0.96rem;
+      color: #cbd5e1;
     }
 
     .direct-link a {
@@ -480,8 +497,8 @@
 
     footer {
       text-align: center;
-      padding: 26px 20px;
-      font-size: 0.84rem;
+      padding: 28px 20px;
+      font-size: 0.92rem;
       color: var(--muted);
       border-top: 1px solid var(--border);
     }
@@ -490,6 +507,20 @@
       color: var(--navy);
       font-weight: 700;
       text-decoration: none;
+    }
+
+    /* AJUSTE PARA PDF / IMPRESSÃO */
+    @media print {
+      .topbar {
+        position: static !important;
+      }
+      .service-card,
+      .concept-card,
+      .frontend-banner,
+      .form-card {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
     }
   </style>
 </head>
@@ -572,7 +603,7 @@
       </div>
     </section>
 
-    <!-- SERVIÇOS -->
+    <!-- SERVIÇOS (todos com botão Falar com a gente pro mesmo WhatsApp) -->
     <section>
       <div class="section-head">
         <span class="section-tag">Ecossistema</span>
@@ -583,22 +614,34 @@
           <div class="service-icon">🗞️</div>
           <h3>Jornal Impresso</h3>
           <p>Edição de colecionador com crônicas, memória local e distribuição nos bairros da Bacia.</p>
+          <a href="https://wa.me/5548999525137?text=Ol%C3%A1%2C%20Carlos!%20Quero%20falar%20sobre%20o%20Jornal%20Impresso%20T%C3%A1%20na%20Gamela." target="_blank" rel="noopener" class="btn btn-card">
+            Falar com a gente ↗
+          </a>
         </div>
+
         <div class="service-card">
           <div class="service-icon">📍</div>
           <h3>Guia Digital Ok Gamela</h3>
           <p>Diretório do comércio local com acesso rápido e link direto para o WhatsApp.</p>
+          <a href="https://wa.me/5548999525137?text=Ol%C3%A1%2C%20Carlos!%20Quero%20falar%20sobre%20o%20Guia%20Digital%20Ok%20Gamela." target="_blank" rel="noopener" class="btn btn-card">
+            Falar com a gente ↗
+          </a>
         </div>
+
         <div class="service-card">
           <div class="service-icon">🚀</div>
           <h3>Anúncios Digitais &amp; Marketing de Alavancagem</h3>
           <p>Serviços de anúncios digitais e marketing de alavancagem em negócios. Consulte-nos.</p>
+          <a href="https://wa.me/5548999525137?text=Ol%C3%A1%2C%20Carlos!%20Quero%20saber%20sobre%20An%C3%BAncios%20Digitais%20e%20Marketing%20de%20Alavancagem." target="_blank" rel="noopener" class="btn btn-card">
+            Falar com a gente ↗
+          </a>
         </div>
+
         <div class="service-card highlight">
           <div class="service-icon">📲</div>
           <h3>Anúncios &amp; QR Code</h3>
           <p><strong>Cresça com a gente, venha de uma vez antes que seja tarde.</strong></p>
-          <a href="https://wa.me/5548999525137?text=Ol%C3%A1%2C%20Carlos!%20Quero%20saber%20sobre%20an%C3%BAncios%20e%20QR%20Code%20no%20T%C3%A1%20na%20Gamela." target="_blank" rel="noopener" class="btn btn-amber btn-sm">
+          <a href="https://wa.me/5548999525137?text=Ol%C3%A1%2C%20Carlos!%20Quero%20saber%20sobre%20An%C3%BAncios%20e%20QR%20Code%20no%20T%C3%A1%20na%20Gamela." target="_blank" rel="noopener" class="btn btn-card">
             Falar com a gente ↗
           </a>
         </div>
