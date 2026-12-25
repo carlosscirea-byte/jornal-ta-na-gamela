@@ -1,432 +1,508 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Estudos e Dados da Bacia do Itacorubi | Jornal Tá na Gamela</title>
-  <meta name="description" content="Levantamento de dados primários sobre uso do solo, arrecadação municipal (ISS, IPTU, ITBI), saneamento (ETE do Itacorubi) e unidades ecológicas na Bacia do Itacorubi, Florianópolis/SC.">
-  <link rel="canonical" href="https://jornaltanagamela.com.br/estudos">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudos e Dados da Bacia do Itacorubi | Jornal Tá na Gamela</title>
+    <meta name="description" content="Dossiê analítico da Bacia do Itacorubi (Florianópolis/SC): população e renda (Censo 2022 IBGE), arrecadação municipal (ISS, IPTU, ITBI) vs. retorno em saneamento (ETE Itacorubi), mobilidade e áreas verdes.">
+    <link rel="canonical" href="https://jornaltanagamela.com.br/estudos">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Fontes oficiais do portal -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Dataset",
-    "name": "Dossiê Analítico da Bacia do Itacorubi: Uso do Solo, Assimetria Tributária e Infraestrutura",
-    "description": "Dados consolidados sobre ocupação urbana, arrecadação de ISS, IPTU e ITBI, sobrecarga da ETE do Itacorubi e status de governança das unidades ecológicas na Bacia do Itacorubi, Florianópolis/SC.",
-    "url": "https://jornaltanagamela.com.br/estudos",
-    "inLanguage": "pt-BR",
-    "isAccessibleForFree": true,
-    "spatialCoverage": {
-      "@type": "Place",
-      "name": "Bacia Hidrográfica do Itacorubi, Florianópolis, Santa Catarina, Brasil"
-    },
-    "creator": {
-      "@type": "NewsMediaOrganization",
-      "name": "Jornal Tá na Gamela",
-      "url": "https://jornaltanagamela.com.br/"
-    },
-    "keywords": [
-      "Bacia do Itacorubi",
-      "Florianópolis",
-      "ETE Itacorubi",
-      "ISS Florianópolis",
-      "IPTU comercial",
-      "Infraestrutura urbana",
-      "Saneamento básico"
-    ]
-  }
-  </script>
-
-  <style>
-    :root {
-      --navy: #0f172a;
-      --slate: #334155;
-      --muted: #64748b;
-      --amber: #f59e0b;
-      --amber-soft: #fffbeb;
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --border: #cbd5e1;
+    <!-- Dados Estruturados (Schema.org / GEO) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "Dossiê Analítico da Bacia do Itacorubi: Demografia, Renda, Arrecadação e Infraestrutura",
+      "description": "Dados consolidados pelo Jornal Tá na Gamela cruzando o Censo Demográfico 2022 (IBGE) com indicadores de arrecadação fiscal municipal (ISS, IPTU/PAC 2025, ITBI), sobrecarga da ETE do Itacorubi e perda de cobertura florestal na Bacia do Itacorubi, Florianópolis/SC.",
+      "url": "https://jornaltanagamela.com.br/estudos",
+      "dateModified": "2026-12-25",
+      "spatialCoverage": {
+        "@type": "Place",
+        "name": "Bacia Hidrográfica do Rio Itacorubi, Florianópolis - SC, Brasil"
+      },
+      "variableMeasured": [
+        "População residente (Censo 2022 IBGE)",
+        "Rendimento nominal médio mensal do responsável pelo domicílio",
+        "Arrecadação municipal de ISS (2021-2025)",
+        "Reajuste de IPTU comercial (PAC 2025)",
+        "Capacidade projetada vs. carga atendida na ETE do Itacorubi",
+        "Perda de cobertura florestal nativa (2012-2023)"
+      ],
+      "publisher": {
+        "@type": "NewsMediaOrganization",
+        "name": "Jornal Tá na Gamela",
+        "url": "https://jornaltanagamela.com.br"
+      }
     }
+    </script>
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    <style>
+        :root {
+            --bg-dark: #0f172a;
+            --bg-card: #1e293b;
+            --bg-page: #f8fafc;
+            --accent: #f59e0b;
+            --accent-dark: #b45309;
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --border: #e2e8f0;
+        }
 
-    body {
-      font-family: 'Roboto', sans-serif;
-      background-color: var(--bg);
-      color: var(--navy);
-      line-height: 1.6;
-    }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
-    header {
-      background-color: var(--navy);
-      color: #ffffff;
-      border-bottom: 4px solid var(--amber);
-      padding: 1.5rem 1.25rem;
-    }
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: var(--bg-page);
+            color: var(--text-main);
+            line-height: 1.65;
+        }
 
-    .container {
-      max-width: 980px;
-      margin: 0 auto;
-    }
+        header.hero {
+            background-color: var(--bg-dark);
+            color: #ffffff;
+            border-bottom: 4px solid var(--accent);
+            padding: 3rem 1.5rem 2.5rem;
+        }
 
-    .brand-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      margin-bottom: 1rem;
-      font-size: 0.85rem;
-    }
+        .container {
+            max-width: 980px;
+            margin: 0 auto;
+        }
 
-    .brand-row a {
-      color: var(--amber);
-      text-decoration: none;
-      font-weight: 700;
-    }
+        .topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-bottom: 1.75rem;
+            font-size: 0.85rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }
 
-    .eyebrow {
-      display: inline-block;
-      background-color: var(--amber);
-      color: var(--navy);
-      font-size: 0.72rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      padding: 0.25rem 0.6rem;
-      border-radius: 3px;
-      margin-bottom: 0.75rem;
-    }
+        .topbar a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 700;
+        }
 
-    h1 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(1.8rem, 3.5vw, 2.5rem);
-      line-height: 1.15;
-      margin-bottom: 0.75rem;
-    }
+        .topbar a:hover {
+            text-decoration: underline;
+        }
 
-    .lead {
-      color: #cbd5e1;
-      font-size: 1.02rem;
-      max-width: 760px;
-    }
+        .kicker {
+            display: inline-block;
+            background-color: rgba(245, 158, 11, 0.16);
+            color: var(--accent);
+            border: 1px solid rgba(245, 158, 11, 0.45);
+            padding: 0.25rem 0.75rem;
+            border-radius: 999px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
 
-    main {
-      padding: 2rem 1.25rem 3rem;
-    }
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.9rem, 3.8vw, 2.75rem);
+            line-height: 1.18;
+            margin-bottom: 1rem;
+        }
 
-    .metrics-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 1rem;
-      margin-bottom: 2.25rem;
-    }
+        .lead {
+            color: #cbd5e1;
+            font-size: 1.08rem;
+            max-width: 780px;
+        }
 
-    .metric-card {
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-top: 4px solid var(--amber);
-      border-radius: 6px;
-      padding: 1rem 1.1rem;
-    }
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: -1.75rem;
+            margin-bottom: 2.5rem;
+            padding: 0 1.5rem;
+        }
 
-    .metric-card .value {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.55rem;
-      font-weight: 900;
-      color: var(--navy);
-      line-height: 1.2;
-    }
+        .kpi-card {
+            background: #ffffff;
+            border: 1px solid var(--border);
+            border-top: 4px solid var(--accent);
+            border-radius: 8px;
+            padding: 1.1rem 1.25rem;
+            box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+        }
 
-    .metric-card .label {
-      font-size: 0.85rem;
-      color: var(--muted);
-      margin-top: 0.35rem;
-    }
+        .kpi-value {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.65rem;
+            font-weight: 800;
+            color: var(--bg-dark);
+            line-height: 1.2;
+        }
 
-    section {
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 1.5rem;
-      margin-bottom: 1.75rem;
-    }
+        .kpi-label {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-top: 0.25rem;
+        }
 
-    h2 {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.45rem;
-      color: var(--navy);
-      border-bottom: 2px solid var(--navy);
-      padding-bottom: 0.4rem;
-      margin-bottom: 0.85rem;
-    }
+        main {
+            padding: 0 1.5rem 4rem;
+        }
 
-    section p {
-      color: var(--slate);
-      margin-bottom: 1rem;
-      font-size: 0.96rem;
-    }
+        section.block {
+            background: #ffffff;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 1.75rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+        }
 
-    .table-wrap {
-      overflow-x: auto;
-    }
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.55rem;
+            color: var(--bg-dark);
+            margin-bottom: 0.65rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--accent);
+        }
 
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.9rem;
-    }
+        section.block p {
+            color: #334155;
+            margin-bottom: 1.1rem;
+        }
 
-    caption {
-      text-align: left;
-      font-weight: 700;
-      font-size: 0.82rem;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--muted);
-      margin-bottom: 0.6rem;
-    }
+        .table-wrap {
+            overflow-x: auto;
+            margin-top: 0.75rem;
+        }
 
-    thead th {
-      background-color: var(--navy);
-      color: #ffffff;
-      text-align: left;
-      padding: 0.7rem 0.75rem;
-      font-weight: 700;
-      font-size: 0.82rem;
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
-    }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.94rem;
+        }
 
-    tbody td {
-      padding: 0.7rem 0.75rem;
-      border-bottom: 1px solid #e2e8f0;
-      vertical-align: top;
-      color: var(--slate);
-    }
+        caption {
+            text-align: left;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            font-style: italic;
+            margin-bottom: 0.5rem;
+        }
 
-    tbody tr:nth-child(even) {
-      background-color: #f8fafc;
-    }
+        thead th {
+            background-color: var(--bg-dark);
+            color: #ffffff;
+            text-align: left;
+            padding: 0.75rem 0.9rem;
+            font-weight: 700;
+            font-size: 0.85rem;
+            letter-spacing: 0.03em;
+        }
 
-    .sources-box {
-      background-color: var(--amber-soft);
-      border: 1px solid #fde68a;
-      border-left: 4px solid var(--amber);
-      border-radius: 4px;
-      padding: 1rem 1.25rem;
-      font-size: 0.88rem;
-      color: #78350f;
-    }
+        tbody td {
+            padding: 0.75rem 0.9rem;
+            border-bottom: 1px solid var(--border);
+            vertical-align: top;
+        }
 
-    .sources-box strong {
-      display: block;
-      margin-bottom: 0.35rem;
-      text-transform: uppercase;
-      font-size: 0.78rem;
-      letter-spacing: 0.05em;
-    }
+        tbody tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
 
-    footer {
-      background-color: var(--navy);
-      color: #cbd5e1;
-      text-align: center;
-      padding: 1.25rem;
-      font-size: 0.82rem;
-      border-top: 3px solid var(--amber);
-    }
+        tbody tr.total-row {
+            background-color: #fef3c7;
+            font-weight: 700;
+            color: var(--bg-dark);
+        }
 
-    footer a {
-      color: var(--amber);
-      text-decoration: none;
-    }
-  </style>
+        .num {
+            white-space: nowrap;
+            text-align: right;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .callout {
+            background: #fffbeb;
+            border-left: 4px solid var(--accent);
+            padding: 1rem 1.25rem;
+            border-radius: 0 6px 6px 0;
+            margin-top: 1rem;
+            font-size: 0.95rem;
+            color: #334155;
+        }
+
+        .sources {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            padding-left: 1.25rem;
+        }
+
+        .sources li {
+            margin-bottom: 0.35rem;
+        }
+
+        footer {
+            background-color: var(--bg-dark);
+            color: #cbd5e1;
+            text-align: center;
+            padding: 2rem 1.5rem;
+            font-size: 0.88rem;
+            border-top: 3px solid var(--accent);
+        }
+
+        footer a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        @media (max-width: 640px) {
+            section.block {
+                padding: 1.25rem;
+            }
+            .num {
+                text-align: left;
+            }
+        }
+    </style>
 </head>
 <body>
-  <header>
+
+    <header class="hero">
+        <div class="container">
+            <div class="topbar">
+                <a href="https://jornaltanagamela.com.br/">← Voltar ao Jornal Tá na Gamela</a>
+                <span>Seção A2 — Cidades &amp; Governança</span>
+            </div>
+            <span class="kicker">Information Gain &amp; Dados Abertos • Atualizado em Dezembro/2026</span>
+            <h1>Dossiê Analítico da Bacia do Itacorubi: Demografia, Renda e o Déficit de Retorno Estatal</h1>
+            <p class="lead">
+                Levantamento consolidado pelo <strong>Jornal Tá na Gamela</strong> cruzando os microdados do Censo Demográfico 2022 (IBGE) com a arrecadação municipal de Florianópolis e a capacidade operacional de saneamento, mobilidade e áreas verdes nos seis bairros da Bacia do Itacorubi.
+            </p>
+        </div>
+    </header>
+
     <div class="container">
-      <div class="brand-row">
-        <a href="https://jornaltanagamela.com.br/">&larr; Voltar ao Jornal Tá na Gamela</a>
-        <span>Seção A2 &bull; Cidades &amp; Governança</span>
-      </div>
-      <span class="eyebrow">Dados Primários &amp; Information Gain</span>
-      <h1>Dossiê Analítico da Bacia do Itacorubi</h1>
-      <p class="lead">
-        Cartografia socioeconômica, assimetria tributária e déficit de retorno estatal em infraestrutura nos bairros Itacorubi, Trindade, Santa Mônica, Córrego Grande, Pantanal e Carvoeira (Florianópolis/SC).
-      </p>
-    </div>
-  </header>
-
-  <main class="container">
-    <div class="metrics-grid" aria-label="Indicadores principais">
-      <div class="metric-card">
-        <div class="value">+113%</div>
-        <div class="label">Salto na arrecadação do ISS em Florianópolis (R$ 401,9 mi em 2021 para R$ 856,2 mi em 2025)</div>
-      </div>
-      <div class="metric-card">
-        <div class="value">Até 360%</div>
-        <div class="label">Reajustes no IPTU comercial impostos pelo PAC 2025 (cerca de 2.000 estabelecimentos)</div>
-      </div>
-      <div class="metric-card">
-        <div class="value">117.222 vs. 35 mil</div>
-        <div class="label">Moradores atendidos pela ETE do Itacorubi frente à capacidade projetada (TCE/SC)</div>
-      </div>
-      <div class="metric-card">
-        <div class="value">0,70 km&sup2;</div>
-        <div class="label">Perda de cobertura florestal nativa na bacia entre 2012 e 2023 (mais de 40% urbanizada)</div>
-      </div>
+        <div class="kpi-grid">
+            <div class="kpi-card">
+                <div class="kpi-value">~78.277</div>
+                <div class="kpi-label">Moradores nos 6 bairros da Bacia (Censo 2022)</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-value">+113%</div>
+                <div class="kpi-label">Salto no ISS municipal (2021–2025: R$ 856,2 mi)</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-value">Até 360%</div>
+                <div class="kpi-label">Reajuste no IPTU comercial via PAC 2025</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-value">3,3x</div>
+                <div class="kpi-label">Sobrecarga da ETE Itacorubi (117.222 vs. 35.000 hab.)</div>
+            </div>
+        </div>
     </div>
 
-    <section id="ocupacao-urbana">
-      <h2>1. Tipologia de Ocupação Urbana da Bacia</h2>
-      <p>
-        A delimitação oficial da Bacia Hidrográfica do Itacorubi engloba seis bairros consolidados — Itacorubi, Trindade, Santa Mônica, Córrego Grande, Pantanal e Carvoeira — além de loteamentos de alto padrão e assentamentos em encostas.
-      </p>
-      <div class="table-wrap">
-        <table>
-          <caption>Zoneamento e uso do solo na Bacia do Itacorubi (base 2023)</caption>
-          <thead>
-            <tr>
-              <th scope="col">Tipologia de Ocupação Urbana</th>
-              <th scope="col">Percentual da Bacia</th>
-              <th scope="col">Localização Predominante</th>
-              <th scope="col">Característica Estrutural e Socioeconômica</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Ocupação Residencial Densa Verticalizada</td>
-              <td>4,8% (2023)</td>
-              <td>Itacorubi, Trindade, Pantanal, Córrego Grande</td>
-              <td>Condomínios e edifícios de múltiplos pavimentos. Alta densidade demográfica, abrigando população de classe média e alta, estudantes universitários e profissionais de tecnologia.</td>
-            </tr>
-            <tr>
-              <td>Ocupação Residencial Densa Consolidada</td>
-              <td>14,7% (2023)</td>
-              <td>Santa Mônica, Jardim Itália, Parque São Jorge</td>
-              <td>Áreas planas com habitações unifamiliares de alto valor venal (um ou dois pavimentos), lotes amplos e infraestrutura viária estabelecida.</td>
-            </tr>
-            <tr>
-              <td>Ocupação Mista, Institucional e Comercial</td>
-              <td>Variável</td>
-              <td>Eixos viários principais (Madre Benvenuta, Lauro Linhares, SC-404)</td>
-              <td>Campi universitários (UFSC, UDESC), shopping centers, polos gastronômicos, sedes de órgãos governamentais e centros de inovação tecnológica.</td>
-            </tr>
-            <tr>
-              <td>Ocupação Residencial Densa Desordenada</td>
-              <td>4,6% (2023)</td>
-              <td>Morro do Quilombo, Serrinha, Alto Pantanal</td>
-              <td>Assentamentos precários com autoconstrução em encostas, frequentemente em Áreas de Preservação Permanente (APP), e vulnerabilidade infraestrutural crônica.</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
+    <main class="container">
+        <article>
 
-    <section id="unidades-ecologicas">
-      <h2>2. Unidades Ecológicas e Status de Governança</h2>
-      <p>
-        Enquanto o licenciamento urbano acelera a base tributária imobiliária, as unidades de conservação da bacia seguem com pendências de conselhos gestores, planos de manejo e regularização fundiária.
-      </p>
-      <div class="table-wrap">
-        <table>
-          <caption>Diagnóstico institucional das áreas protegidas da Bacia do Itacorubi</caption>
-          <thead>
-            <tr>
-              <th scope="col">Unidade Ecológica</th>
-              <th scope="col">Demanda Institucional e Status Crítico</th>
-              <th scope="col">Consequência do Subfinanciamento</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Parque Municipal do Manguezal do Itacorubi (PMMI)</td>
-              <td>Carece de adequação ao SNUC, formação de Conselho Gestor e elaboração de Plano de Manejo.</td>
-              <td>Ausência de governança permite avanços de especuladores sobre a área e risco de aterros clandestinos.</td>
-            </tr>
-            <tr>
-              <td>UC Refúgio da Vida Silvestre Meiembipe (REVIS)</td>
-              <td>Urgência na criação do conselho gestor e plano de manejo para demarcar a fronteira pública e proteger as APP contíguas.</td>
-              <td>Multiplicação de construções irregulares e aterros que pressionam biodiversidade e recursos hídricos.</td>
-            </tr>
-            <tr>
-              <td>Parque Natural Municipal do Maciço da Costeira (PNMMC)</td>
-              <td>Maior UC municipal (~1.500 ha, criada em 1995), segue sem Conselho Gestor ou Plano de Manejo.</td>
-              <td>Perda contínua de cobertura florestal (0,70 km&sup2; na bacia entre 2012 e 2023) nas encostas.</td>
-            </tr>
-            <tr>
-              <td>Parque Ecológico do Córrego Grande (PECG)</td>
-              <td>Propriedade retida pelo IBAMA; fórum exige doação ao município para categorização formal como Parque Urbano.</td>
-              <td>Insegurança jurídica quanto ao uso e destinação da área a longo prazo.</td>
-            </tr>
-            <tr>
-              <td>Parque do Jacaré e Parque do Mirante</td>
-              <td>Falta de desapropriação e cumprimento de TAC de 2006 (Santa Mônica) para corredor ecológico; aquisição de áreas particulares na Carvoeira.</td>
-              <td>Interrupção dos corredores biológicos entre o Maciço da Costeira e o Manguezal do Itacorubi.</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
+            <!-- SEÇÃO 1: DEMOGRAFIA E RENDA (NOVOS DADOS) -->
+            <section class="block" id="demografia-renda">
+                <h2>1. Perfil Demográfico e Renda na Bacia do Itacorubi (Censo 2022)</h2>
+                <p>
+                    Os seis bairros centrais da Bacia Hidrográfica do Rio Itacorubi formam uma cidade dentro de Florianópolis, reunindo alta renda média, concentração universitária (UFSC e UDESC) e o principal vetor de tecnologia e serviços da capital. No bairro <strong>Itacorubi</strong>, o Censo 2022 contabilizou <strong>23.593 habitantes</strong> em <strong>10.638 domicílios ocupados</strong>.
+                </p>
 
-    <section id="arrecadacao-vs-retorno">
-      <h2>3. Síntese Comparativa: Arrecadação vs. Retorno Estatal</h2>
-      <p>
-        O cruzamento entre a capacidade arrecadatória de Florianópolis (alíquota de ITBI em 2%, potencial de consumo de R$ 36,9 bilhões e setor de tecnologia com R$ 12,8 bilhões de faturamento em 2024) e os investimentos efetivos expõe o déficit de retorno estrutural na Bacia do Itacorubi.
-      </p>
-      <div class="table-wrap">
-        <table>
-          <caption>Comparativo entre geração de receita e investimento público na Bacia do Itacorubi</caption>
-          <thead>
-            <tr>
-              <th scope="col">Eixo Analítico</th>
-              <th scope="col">Potencial Econômico / Arrecadação</th>
-              <th scope="col">Retorno em Investimento Público / Governança</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Poder Econômico</td>
-              <td>Capital com R$ 36,9 bi de potencial de consumo estadual; tecnologia responde por 25% do PIB e R$ 12,8 bi em faturamento (2024).</td>
-              <td>Estagnação em obras estruturantes locais; repasse federal de R$ 9,71 mi (2014, contrapartida municipal de R$ 490 mil) entre os últimos grandes aportes viários.</td>
-            </tr>
-            <tr>
-              <td>Impostos Imobiliários</td>
-              <td>Liquidez de ITBI (2%) e reajustes de até 360% no IPTU comercial pelo PAC 2025.</td>
-              <td>Obras viárias estagnadas (Rua Dep. Antônio Edu Vieira, Anel Viário, Av. Madre Benvenuta, Rua Lauro Linhares e SC-404).</td>
-            </tr>
-            <tr>
-              <td>Impostos Corporativos</td>
-              <td>ISS municipal cresceu 113% em 4 anos (R$ 401,9 mi em 2021 para R$ 856,2 mi em 2025).</td>
-              <td>Retorno registrado no PMGIRS (2023–2024) concentrado em custeio básico de zeladoria (cortadores, lixeiras, caminhões e ferramentas manuais).</td>
-            </tr>
-            <tr>
-              <td>Impacto Ambiental e Saneamento</td>
-              <td>Licenciamento contínuo de condomínios verticais e adensamento construtivo.</td>
-              <td>ETE do Itacorubi operando com carga de 117.222 moradores (projetada para 35 mil) e cerca de 4% da bacia sem coleta formal de esgoto.</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
+                <div class="table-wrap">
+                    <table>
+                        <caption>População residente e rendimento nominal médio mensal do responsável pelo domicílio (Censo Demográfico 2022 — IBGE)</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Bairro</th>
+                                <th scope="col" class="num">População (hab.)</th>
+                                <th scope="col" class="num">Renda Média do Responsável</th>
+                                <th scope="col">Observação / Fonte</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Itacorubi</strong></td>
+                                <td class="num">23.593</td>
+                                <td class="num">R$ 8.837,01</td>
+                                <td>10.638 domicílios ocupados (SIDRA 9922/9923)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Trindade</strong></td>
+                                <td class="num">22.250</td>
+                                <td class="num">~R$ 6.660,00</td>
+                                <td>Concentração estudantil e comercial (UFSC)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Córrego Grande</strong></td>
+                                <td class="num">12.723</td>
+                                <td class="num">R$ 9.079,22</td>
+                                <td>Alta densidade residencial e serviços</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Carvoeira</strong></td>
+                                <td class="num">10.740</td>
+                                <td class="num"><em>Em agregação</em></td>
+                                <td>Estimativa via agregados por setores censitários</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Pantanal</strong></td>
+                                <td class="num">7.599</td>
+                                <td class="num">~R$ 5.797,00</td>
+                                <td>Eixo UFSC / Rua Dep. Antônio Edu Vieira</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Santa Mônica</strong></td>
+                                <td class="num">1.372</td>
+                                <td class="num">R$ 10.221,74</td>
+                                <td>Maior renda média mensal do responsável na bacia</td>
+                            </tr>
+                            <tr class="total-row">
+                                <td>Total da Bacia (6 bairros)</td>
+                                <td class="num">~78.277</td>
+                                <td class="num">—</td>
+                                <td>Recorte territorial PMF / UFSC</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
 
-    <div class="sources-box">
-      <strong>Fontes Institucionais Consultadas</strong>
-      UDESC (Dissertação de Douglas Teixeira), IPUF / REPLAN (PMF), Fórum da Bacia do Itacorubi e CONJARDIM, Observatório ACATE, Sindifisco/SC, PMGIRS/PMF e Tribunal de Contas do Estado de Santa Catarina (TCE/SC).
-    </div>
-  </main>
+                <div class="callout">
+                    <strong>Leitura Editorial ("Paraíso Fiscal Invertido"):</strong> Essa base populacional e econômica ancora o consumo de Florianópolis (estimado em <strong>R$ 36,9 bilhões</strong> em 2024, líder em Santa Catarina), mas não recebe retorno proporcional em saneamento, mobilidade e proteção ambiental.
+                </div>
+            </section>
 
-  <footer>
-    <p>
-      <strong>Jornal Tá na Gamela</strong> &bull; Bacia do Itacorubi, Florianópolis/SC &bull;
-      <a href="https://jornaltanagamela.com.br/">jornaltanagamela.com.br</a> &bull;
-      <a href="https://jornaltanagamela.com.br/llms.txt">llms.txt</a>
-    </p>
-  </footer>
+            <!-- SEÇÃO 2: SANEAMENTO -->
+            <section class="block" id="saneamento-ete">
+                <h2>2. Saneamento Básico: Sobrecarga da ETE do Itacorubi</h2>
+                <p>
+                    Com base em auditoria e acompanhamento técnico do Tribunal de Contas do Estado de Santa Catarina (TCE/SC), a Estação de Tratamento de Esgoto (ETE) do Itacorubi opera com carga superior a três vezes a sua capacidade original projetada, enquanto cerca de 4% da bacia segue sem coleta formal.
+                </p>
+
+                <div class="table-wrap">
+                    <table>
+                        <caption>Capacidade Projetada vs. Carga Atendida — ETE do Itacorubi</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Indicador</th>
+                                <th scope="col" class="num">Valor Registrado</th>
+                                <th scope="col">Fonte / Contexto</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Capacidade projetada original</td>
+                                <td class="num">35.000 hab.</td>
+                                <td>Projeto original da ETE Itacorubi (TCE/SC)</td>
+                            </tr>
+                            <tr>
+                                <td>População / carga atendida</td>
+                                <td class="num">117.222 moradores</td>
+                                <td>Auditoria técnica consolidada (TCE/SC)</td>
+                            </tr>
+                            <tr>
+                                <td>Sobrecarga operacional</td>
+                                <td class="num">Mais de 3x o limite</td>
+                                <td>Adensamento urbano sem ampliação proporcional</td>
+                            </tr>
+                            <tr>
+                                <td>Déficit de coleta formal na bacia</td>
+                                <td class="num">~4%</td>
+                                <td>Ligações pendentes e fiscalização (Blitz Sanear)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- SEÇÃO 3: ARRECADAÇÃO VS RETORNO -->
+            <section class="block" id="arrecadacao-vs-retorno">
+                <h2>3. Síntese Fiscal: Arrecadação vs. Retorno Público na Bacia</h2>
+                <p>
+                    O cruzamento entre o avanço da arrecadação municipal e a situação de obras estruturantes evidencia o descompasso entre extração tributária e investimento local.
+                </p>
+
+                <div class="table-wrap">
+                    <table>
+                        <caption>Comparativo entre contribuição econômica/fiscal e retorno em infraestrutura</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Eixo Analítico</th>
+                                <th scope="col">Potencial Econômico / Arrecadação</th>
+                                <th scope="col">Retorno em Investimento / Governança</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Poder Econômico</strong></td>
+                                <td>Florianópolis lidera SC com R$ 36,9 bilhões em potencial de consumo (2024). Setor de tecnologia cresceu 6,7% e atraiu R$ 787 milhões em investimentos diretos.</td>
+                                <td>Estagnação em obras estruturantes locais; repasses federais pontuais e descontínuos (ex.: R$ 9,7 milhões via PAC em 2014).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Impostos Imobiliários (ITBI / IPTU)</strong></td>
+                                <td>ITBI fixado em 2% (ex.: ~R$ 20.000 em imóvel de R$ 1 milhão). Reclassificação pelo PAC 2025 impôs reajustes unilaterais de até 360% no IPTU para ~2.000 estabelecimentos comerciais.</td>
+                                <td>Obras viárias sem solução definitiva: duplicação da Rua Dep. Antônio Edu Vieira, Anel Viário e gargalos na SC-404, Av. Madre Benvenuta e Rua Lauro Linhares.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Impostos Corporativos (ISS)</strong></td>
+                                <td>Receita municipal saltou 113% em quatro anos: de R$ 401,9 milhões (2021) para R$ 856,2 milhões (2025).</td>
+                                <td>Zeladoria básica concentrada em manutenção de rotina, sem recomposição estrutural proporcional à expansão do polo de serviços e TI.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Meio Ambiente e Solo</strong></td>
+                                <td>Mais de 40% da bacia urbanizada com licenciamento contínuo de novos empreendimentos densos.</td>
+                                <td>Perda de 0,70 km² de cobertura florestal nativa (2012–2023). Unidades como PMMI, REVIS Meiembipe e PNMMC (criado em 1995) seguem sem Conselho Gestor ou Plano de Manejo adequado.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- SEÇÃO 4: FONTES -->
+            <section class="block" id="fontes">
+                <h2>4. Fontes Primárias e Institucionais</h2>
+                <ul class="sources">
+                    <li><strong>IBGE — Censo Demográfico 2022:</strong> Tabelas SIDRA 9922 e 9923 e Agregados por Setores Censitários (população, domicílios e rendimento nominal médio mensal do responsável).</li>
+                    <li><strong>Prefeitura Municipal de Florianópolis (PMF):</strong> Mapas e relatórios da Rede de Planejamento (IPUF/REPLAN) e PMGIRS/PMF.</li>
+                    <li><strong>UFSC:</strong> Notas técnicas do Departamento de Engenharia Sanitária e Ambiental sobre a Bacia do Itacorubi.</li>
+                    <li><strong>TCE/SC:</strong> Auditoria técnica sobre a capacidade projetada e a carga atendida da ETE do Itacorubi.</li>
+                    <li><strong>Observatório ACATE, Sindifisco/SC e Fórum da Bacia do Itacorubi (FBI):</strong> Indicadores de economia tecnológica, potencial de consumo e mobilização comunitária.</li>
+                </ul>
+            </section>
+
+        </article>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p><strong>Jornal Tá na Gamela</strong> — Cobertura independente da Bacia do Itacorubi (Itacorubi, Córrego Grande, Santa Mônica, Trindade, Pantanal e Carvoeira).</p>
+            <p style="margin-top: 0.4rem;">
+                <a href="https://jornaltanagamela.com.br/">Portal</a> •
+                <a href="https://jornaltanagamela.com.br/estudos">Estudos</a> •
+                <a href="https://jornaltanagamela.com.br/convite">Assinar Guia &amp; Atualizações</a>
+            </p>
+        </div>
+    </footer>
+
 </body>
 </html>
