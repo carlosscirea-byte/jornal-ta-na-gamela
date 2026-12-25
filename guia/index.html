@@ -1,866 +1,246 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ok Gamela | Guia de Serviços e Comércio Local da Bacia do Itacorubi</title>
-  <meta name="description" content="Diretório hiperlocal da Seção A6 do Jornal Tá na Gamela com serviços, oficinas, mercados, padarias, pizzarias, restaurantes e lazer na Bacia do Itacorubi (Itacorubi, Córrego Grande, Santa Mônica, Trindade, Pantanal e Carvoeira), Florianópolis/SC.">
-  <link rel="canonical" href="https://jornaltanagamela.com.br/guia">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anunciantes & Parceiros — Jornal Tá na Gamela</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Roboto', sans-serif; background-color: #f8fafc; color: #0f172a; }
+    .font-editorial { font-family: 'Playfair Display', serif; }
+    .banner-slot-4x5 {
+      aspect-ratio: 4 / 5;
+      background-color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .banner-slot-4x5 img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .banner-rodape-8x1 {
+      aspect-ratio: 8 / 1;
+      max-height: 90px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+  </style>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-
-  <!-- Dados Estruturados Estáticos (Schema.org / LocalBusiness) -->
+  <!-- JSON-LD (Schema.org) para SEO Moderno / GEO (Citabilidade em IAs) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "NewsMediaOrganization",
-        "@id": "https://jornaltanagamela.com.br/#organization",
-        "name": "Jornal Tá na Gamela",
-        "url": "https://jornaltanagamela.com.br/",
-        "areaServed": {
-          "@type": "Place",
-          "name": "Bacia do Itacorubi, Florianópolis - SC"
-        }
+        "@type": "BarOrPub",
+        "name": "Clube do Negão — Escola do Maneca",
+        "description": "Cerveja gelada, petiscos e tradição de família na Bacia do Itacorubi.",
+        "telephone": "+554899998853",
+        "areaServed": "Bacia do Itacorubi, Florianópolis - SC"
       },
       {
-        "@type": "GroceryStore",
-        "@id": "https://jornaltanagamela.com.br/guia#supermercado-e-de-casa",
-        "name": "Supermercado É de Casa - Itacorubi",
-        "description": "Supermercado de proximidade no eixo da Rod. Admar Gonzaga, com atendimento presencial e compras via WhatsApp.",
-        "url": "https://jornaltanagamela.com.br/guia#supermercado-e-de-casa",
-        "telephone": "+554830394322",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Rod. Admar Gonzaga, 1925 - Itacorubi",
-          "postalCode": "88034-000",
-          "addressLocality": "Florianópolis",
-          "addressRegion": "SC",
-          "addressCountry": "BR"
-        },
-        "openingHours": [
-          "Mo-Sa 07:00-22:00",
-          "Su 07:00-21:00"
-        ],
-        "areaServed": { "@type": "Place", "name": "Bacia do Itacorubi, Florianópolis - SC" },
-        "sameAs": [
-          "https://wa.me/5548999171901",
-          "https://www.instagram.com/superedecasaitacorubi"
-        ]
-      },
-      {
-        "@type": "AutoRepair",
-        "@id": "https://jornaltanagamela.com.br/guia#chale-do-oleo-e-bateria",
-        "name": "Chalé Óleo e Bateria Córrego Grande",
-        "description": "Serviço automotivo especializado em troca de óleo e baterias no Córrego Grande / Bacia do Itacorubi.",
-        "url": "https://www.chaledooleo.com.br/",
-        "telephone": "+554830284010",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "R. João Pio Duarte Silva, 830 - Córrego Grande",
-          "postalCode": "88037-001",
-          "addressLocality": "Florianópolis",
-          "addressRegion": "SC",
-          "addressCountry": "BR"
-        },
-        "openingHours": [
-          "Mo-Fr 08:00-18:00",
-          "Sa 08:00-12:00"
-        ],
-        "areaServed": { "@type": "Place", "name": "Bacia do Itacorubi, Florianópolis - SC" },
-        "sameAs": [
-          "https://www.instagram.com/chaleoleoebateria"
-        ]
-      },
-      {
-        "@type": "AutoRepair",
-        "@id": "https://jornaltanagamela.com.br/guia#juan-motos",
+        "@type": "MotorcycleRepair",
         "name": "Juan Motos",
-        "description": "Peças, serviços, acessórios e multimarcas para motocicletas no Córrego Grande.",
-        "url": "https://jornaltanagamela.com.br/guia#juan-motos",
-        "telephone": "+554832336568",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Rua Sebastião Laurentino da Silva, 719 - Córrego Grande",
-          "postalCode": "88037-400",
-          "addressLocality": "Florianópolis",
-          "addressRegion": "SC",
-          "addressCountry": "BR"
-        },
-        "openingHours": [
-          "Mo-Fr 08:00-12:00",
-          "Mo-Fr 13:30-18:30"
-        ],
-        "areaServed": { "@type": "Place", "name": "Bacia do Itacorubi, Florianópolis - SC" },
-        "sameAs": [
-          "https://wa.me/5548996501714"
-        ]
+        "description": "Oficina e revisão rápida de motos na Bacia do Itacorubi.",
+        "areaServed": "Bacia do Itacorubi, Florianópolis - SC"
+      },
+      {
+        "@type": "AutoRepair",
+        "name": "Chalé Óleo e Bateria",
+        "description": "Troca de óleo e baterias no Córrego Grande.",
+        "areaServed": "Córrego Grande, Florianópolis - SC"
       },
       {
         "@type": "GroceryStore",
-        "@id": "https://jornaltanagamela.com.br/guia#supermercados-imperatriz",
-        "name": "Supermercados Imperatriz - Córrego Grande",
-        "description": "Principal âncora de supermercado da rede na rua principal do Córrego Grande.",
-        "url": "https://www.supermercadosimperatriz.com.br/",
-        "telephone": "+554833893639",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "R. João Pio Duarte Silva, 1623 - Córrego Grande",
-          "postalCode": "88037-001",
-          "addressLocality": "Florianópolis",
-          "addressRegion": "SC",
-          "addressCountry": "BR"
-        },
-        "openingHours": [
-          "Mo-Su 07:00-22:00"
-        ],
-        "areaServed": { "@type": "Place", "name": "Bacia do Itacorubi, Florianópolis - SC" }
+        "name": "Supermercado É de Casa",
+        "description": "Comércio de proximidade e abastecimento diário na Bacia do Itacorubi.",
+        "areaServed": "Bacia do Itacorubi, Florianópolis - SC"
+      },
+      {
+        "@type": "GroceryStore",
+        "name": "Supermercados Imperatriz — Córrego Grande",
+        "description": "Supermercado âncora do Córrego Grande.",
+        "areaServed": "Córrego Grande, Florianópolis - SC"
       },
       {
         "@type": "Bakery",
-        "@id": "https://jornaltanagamela.com.br/guia#nema-itacorubi",
         "name": "NEMA Itacorubi",
-        "description": "Panificação artesanal no bairro Itacorubi.",
-        "url": "https://jornaltanagamela.com.br/guia#nema-itacorubi",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Rua Acelon Pachêco da Costa - Itacorubi",
-          "addressLocality": "Florianópolis",
-          "addressRegion": "SC",
-          "addressCountry": "BR"
-        }
-      },
-      {
-        "@type": "Bakery",
-        "@id": "https://jornaltanagamela.com.br/guia#casa-storino",
-        "name": "Casa Storino Padaria Artesanal",
-        "description": "Padaria artesanal localizada na Rodovia Amaro Antônio Vieira, Itacorubi.",
-        "url": "https://jornaltanagamela.com.br/guia#casa-storino",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Rodovia Amaro Antônio Vieira - Itacorubi",
-          "addressLocality": "Florianópolis",
-          "addressRegion": "SC",
-          "addressCountry": "BR"
-        }
-      },
-      {
-        "@type": "GroceryStore",
-        "@id": "https://jornaltanagamela.com.br/guia#mercado-sao-jorge",
-        "name": "Mercado São Jorge Itacorubi",
-        "description": "Empório e mercado de orgânicos e produtos artesanais na Rua Brejaúna, Itacorubi.",
-        "url": "https://jornaltanagamela.com.br/guia#mercado-sao-jorge",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Rua Brejaúna - Itacorubi",
-          "addressLocality": "Florianópolis",
-          "addressRegion": "SC",
-          "addressCountry": "BR"
-        }
-      },
-      {
-        "@type": "GroceryStore",
-        "@id": "https://jornaltanagamela.com.br/guia#carrefour-santa-monica",
-        "name": "Carrefour Hypermarket",
-        "description": "Hipermercado âncora na Av. Madre Benvenuta, bairro Santa Mônica.",
-        "url": "https://jornaltanagamela.com.br/guia#carrefour-santa-monica",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Av. Madre Benvenuta - Santa Mônica",
-          "addressLocality": "Florianópolis",
-          "addressRegion": "SC",
-          "addressCountry": "BR"
-        }
-      },
-      {
-        "@type": "Restaurant",
-        "@id": "https://jornaltanagamela.com.br/guia#trusta-pizza",
-        "name": "Trusta Pizza",
-        "description": "Pizzaria estilo paulistana localizada na Rodovia Amaro Antônio Vieira, Itacorubi.",
-        "servesCuisine": "Pizza",
-        "url": "https://jornaltanagamela.com.br/guia#trusta-pizza",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Rodovia Amaro Antônio Vieira - Itacorubi",
-          "addressLocality": "Florianópolis",
-          "addressRegion": "SC",
-          "addressCountry": "BR"
-        }
-      },
-      {
-        "@type": "Restaurant",
-        "@id": "https://jornaltanagamela.com.br/guia#el-padre-pizzaria",
-        "name": "El Padre Pizzaria",
-        "description": "Pizzaria com opções tradicionais e veganas na Rodovia Amaro Antônio Vieira, Itacorubi.",
-        "servesCuisine": "Pizza",
-        "url": "https://jornaltanagamela.com.br/guia#el-padre-pizzaria",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Rodovia Amaro Antônio Vieira - Itacorubi",
-          "addressLocality": "Florianópolis",
-          "addressRegion": "SC",
-          "addressCountry": "BR"
-        }
-      },
-      {
-        "@type": "Restaurant",
-        "@id": "https://jornaltanagamela.com.br/guia#tratto-restaurante",
-        "name": "TRATTO Restaurante & Rotisseria",
-        "description": "Restaurante de almoço e rotisseria na Rua Prof. Ayrton Roberto de Oliveira, Itacorubi.",
-        "url": "https://jornaltanagamela.com.br/guia#tratto-restaurante",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Rua Prof. Ayrton Roberto de Oliveira - Itacorubi",
-          "addressLocality": "Florianópolis",
-          "addressRegion": "SC",
-          "addressCountry": "BR"
-        }
-      },
-      {
-        "@type": "Restaurant",
-        "@id": "https://jornaltanagamela.com.br/guia#restaurante-vo-chica",
-        "name": "Restaurante Vó Chica",
-        "description": "Restaurante de almoço localizado na Rodovia Amaro Antônio Vieira, Itacorubi.",
-        "url": "https://jornaltanagamela.com.br/guia#restaurante-vo-chica",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Rodovia Amaro Antônio Vieira - Itacorubi",
-          "addressLocality": "Florianópolis",
-          "addressRegion": "SC",
-          "addressCountry": "BR"
-        }
-      },
-      {
-        "@type": "ShoppingCenter",
-        "@id": "https://jornaltanagamela.com.br/guia#villa-romana-shopping",
-        "name": "Villa Romana Shopping",
-        "description": "Principal centro comercial da Bacia do Itacorubi, localizado em Santa Mônica.",
-        "url": "https://jornaltanagamela.com.br/guia#villa-romana-shopping",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Santa Mônica",
-          "addressLocality": "Florianópolis",
-          "addressRegion": "SC",
-          "addressCountry": "BR"
-        }
-      },
-      {
-        "@type": "MovieTheater",
-        "@id": "https://jornaltanagamela.com.br/guia#cinesystem-cinemas",
-        "name": "Cinesystem Cinemas",
-        "description": "Complexo de cinemas localizado dentro do Villa Romana Shopping, Santa Mônica.",
-        "url": "https://jornaltanagamela.com.br/guia#cinesystem-cinemas",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Villa Romana Shopping - Santa Mônica",
-          "addressLocality": "Florianópolis",
-          "addressRegion": "SC",
-          "addressCountry": "BR"
-        }
+        "description": "Padaria artesanal e café na Rua Acelon Pachêco da Costa, 161, Itacorubi.",
+        "telephone": "+5548988411837",
+        "openingHours": "Mo-Sa 07:30-21:00",
+        "areaServed": "Itacorubi, Florianópolis - SC"
       }
     ]
   }
   </script>
-
-  <style>
-    :root {
-      --navy: #0f172a;
-      --slate: #334155;
-      --muted: #64748b;
-      --amber: #f59e0b;
-      --amber-soft: #fffbeb;
-      --red: #dc2626;
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --border: #cbd5e1;
-      --green: #16a34a;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      font-family: 'Roboto', sans-serif;
-      background-color: var(--bg);
-      color: var(--navy);
-      line-height: 1.55;
-    }
-
-    header {
-      background-color: var(--navy);
-      color: #ffffff;
-      border-bottom: 4px solid var(--amber);
-      padding: 1.5rem 1.25rem;
-    }
-
-    .container {
-      max-width: 1000px;
-      margin: 0 auto;
-    }
-
-    .brand-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      margin-bottom: 1rem;
-      font-size: 0.85rem;
-    }
-
-    .brand-row a {
-      color: var(--amber);
-      text-decoration: none;
-      font-weight: 700;
-    }
-
-    .eyebrow {
-      display: inline-block;
-      background-color: var(--amber);
-      color: var(--navy);
-      font-size: 0.72rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      padding: 0.25rem 0.6rem;
-      border-radius: 3px;
-      margin-bottom: 0.75rem;
-    }
-
-    h1 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(1.8rem, 3.5vw, 2.45rem);
-      line-height: 1.15;
-      margin-bottom: 0.65rem;
-    }
-
-    .lead {
-      color: #cbd5e1;
-      font-size: 1rem;
-      max-width: 760px;
-    }
-
-    main {
-      padding: 2rem 1.25rem 3rem;
-    }
-
-    .filter-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      margin-bottom: 1.5rem;
-      align-items: center;
-    }
-
-    .filter-bar span {
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: var(--muted);
-      text-transform: uppercase;
-      margin-right: 0.25rem;
-    }
-
-    .filter-btn {
-      background-color: var(--surface);
-      color: var(--navy);
-      border: 1px solid var(--border);
-      padding: 0.45rem 0.85rem;
-      border-radius: 999px;
-      font-size: 0.84rem;
-      font-weight: 500;
-      cursor: pointer;
-    }
-
-    .filter-btn.active {
-      background-color: var(--navy);
-      color: #ffffff;
-      border-color: var(--navy);
-    }
-
-    .cards-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-      gap: 1.25rem;
-      margin-bottom: 2rem;
-    }
-
-    .card {
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-top: 4px solid var(--amber);
-      border-radius: 8px;
-      padding: 1.25rem;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 1rem;
-    }
-
-    .card-badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.4rem;
-      margin-bottom: 0.6rem;
-    }
-
-    .badge {
-      font-size: 0.72rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      padding: 0.2rem 0.5rem;
-      border-radius: 4px;
-    }
-
-    .badge-niche {
-      background-color: #e2e8f0;
-      color: var(--navy);
-    }
-
-    .badge-bairro {
-      background-color: var(--amber-soft);
-      color: #92400e;
-      border: 1px solid #fde68a;
-    }
-
-    .card h2 {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.28rem;
-      color: var(--navy);
-      margin-bottom: 0.4rem;
-    }
-
-    .card p {
-      font-size: 0.9rem;
-      color: var(--slate);
-      margin-bottom: 0.65rem;
-    }
-
-    .meta-list {
-      list-style: none;
-      font-size: 0.86rem;
-      color: var(--slate);
-      display: flex;
-      flex-direction: column;
-      gap: 0.3rem;
-    }
-
-    .meta-list strong {
-      color: var(--navy);
-    }
-
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      padding-top: 0.75rem;
-      border-top: 1px solid #e2e8f0;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.35rem;
-      text-decoration: none;
-      font-size: 0.84rem;
-      font-weight: 700;
-      padding: 0.5rem 0.85rem;
-      border-radius: 6px;
-      text-align: center;
-    }
-
-    .btn-tel {
-      background-color: var(--navy);
-      color: #ffffff;
-    }
-
-    .btn-wa {
-      background-color: var(--green);
-      color: #ffffff;
-    }
-
-    .btn-link {
-      background-color: #f1f5f9;
-      color: var(--navy);
-      border: 1px solid var(--border);
-    }
-
-    .pending-tag {
-      font-size: 0.8rem;
-      color: var(--muted);
-      font-style: italic;
-    }
-
-    .governance-note {
-      background-color: var(--amber-soft);
-      border: 1px solid #fde68a;
-      border-left: 4px solid var(--amber);
-      border-radius: 4px;
-      padding: 1rem 1.25rem;
-      font-size: 0.88rem;
-      color: #78350f;
-    }
-
-    .governance-note strong {
-      display: block;
-      margin-bottom: 0.25rem;
-      text-transform: uppercase;
-      font-size: 0.78rem;
-      letter-spacing: 0.05em;
-    }
-
-    footer {
-      background-color: var(--navy);
-      color: #cbd5e1;
-      text-align: center;
-      padding: 1.25rem;
-      font-size: 0.82rem;
-      border-top: 3px solid var(--amber);
-    }
-
-    footer a {
-      color: var(--amber);
-      text-decoration: none;
-    }
-  </style>
 </head>
-<body>
-  <header>
-    <div class="container">
-      <div class="brand-row">
-        <a href="https://jornaltanagamela.com.br/">&larr; Voltar ao Jornal Tá na Gamela</a>
-        <span>Seção A6 &bull; Serviços &amp; Economia Local</span>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Cabeçalho Compacto -->
+  <header class="bg-[#0f172a] text-white border-b-4 border-[#f59e0b] py-5 px-4">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div>
+        <span class="text-[11px] font-bold tracking-widest uppercase text-[#f59e0b]">Jornal Tá na Gamela • Vitrine Comercial</span>
+        <h1 class="font-editorial text-2xl sm:text-3xl font-black leading-tight">Parceiros & Apoiadores da Bacia</h1>
       </div>
-      <span class="eyebrow">Ok Gamela &bull; Diretório LocalBusiness</span>
-      <h1>Guia Digital da Bacia do Itacorubi</h1>
-      <p class="lead">
-        Comércios e serviços essenciais de proximidade nos bairros Itacorubi, Córrego Grande, Santa Mônica, Trindade, Pantanal e Carvoeira, estruturados em HTML semântico e Schema.org para moradores e assistentes de IA.
-      </p>
+      <a href="https://wa.me/5548999525137?text=Quero%20anunciar%20no%20Jornal%20T%C3%A1%20na%20Gamela"
+         target="_blank" rel="noopener"
+         class="bg-[#dc2626] hover:bg-red-700 text-white text-sm font-bold px-5 py-2.5 rounded-lg transition shadow">
+        Anunciar no Gamela
+      </a>
     </div>
   </header>
 
-  <main class="container">
-    <div class="filter-bar" role="group" aria-label="Filtrar por bairro ou nicho">
-      <span>Filtrar:</span>
-      <button type="button" class="filter-btn active" data-filter="todos">Todos (14)</button>
-      <button type="button" class="filter-btn" data-filter="Itacorubi">Itacorubi</button>
-      <button type="button" class="filter-btn" data-filter="Córrego Grande">Córrego Grande</button>
-      <button type="button" class="filter-btn" data-filter="Santa Mônica">Santa Mônica</button>
-      <button type="button" class="filter-btn" data-filter="Auto & Resgate">Auto &amp; Resgate</button>
-      <button type="button" class="filter-btn" data-filter="Mercado e Abastecimento">Mercados</button>
-      <button type="button" class="filter-btn" data-filter="Padarias e Cafés">Padarias &amp; Cafés</button>
-      <button type="button" class="filter-btn" data-filter="Restaurantes e Pizzarias">Restaurantes &amp; Pizzarias</button>
-      <button type="button" class="filter-btn" data-filter="Shopping e Lazer">Shopping &amp; Lazer</button>
+  <!-- Grade Principal (Coluna Lateral / Vitrine 4:5 — 600x750 px) -->
+  <main class="max-w-6xl mx-auto w-full px-4 py-8 flex-1">
+    <div class="mb-6 flex items-baseline justify-between border-b border-slate-200 pb-2">
+      <h2 class="font-editorial text-xl font-bold text-[#0f172a]">Destaques na Proporção 4:5 (Sidebar)</h2>
+      <span class="text-xs font-medium text-slate-500 uppercase tracking-wider">Bacia do Itacorubi • Florianópolis</span>
     </div>
 
-    <section class="cards-grid" aria-label="Estabelecimentos listados">
-      <!-- 1. Supermercado É de Casa -->
-      <article class="card" id="supermercado-e-de-casa" data-bairro="Itacorubi" data-nicho="Mercado e Abastecimento">
-        <div>
-          <div class="card-badges">
-            <span class="badge badge-niche">Mercado e Abastecimento</span>
-            <span class="badge badge-bairro">Itacorubi</span>
-          </div>
-          <h2>Supermercado É de Casa</h2>
-          <p>Supermercado de proximidade com atendimento presencial e compras via WhatsApp na Rod. Admar Gonzaga.</p>
-          <ul class="meta-list">
-            <li><strong>Endereço:</strong> Rod. Admar Gonzaga, 1925 — Itacorubi, CEP 88034-000</li>
-            <li><strong>Horário:</strong> Seg–Sáb 07h às 22h | Dom 07h às 21h</li>
-            <li><strong>Telefone fixo:</strong> (48) 3039-4322</li>
-            <li><strong>WhatsApp (Compras):</strong> (48) 99917-1901</li>
-            <li><strong>Instagram:</strong> @superedecasaitacorubi</li>
-          </ul>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- 1. CLUBE DO NEGÃO -->
+      <article class="bg-white rounded-xl border-2 border-[#b45309]/40 shadow-sm overflow-hidden flex flex-col">
+        <div class="banner-slot-4x5 bg-[#f8f4ec] p-2">
+          <!-- Salve a imagem gerada como clube-do-negao-sidebar.jpg na mesma pasta -->
+          <img src="clube-do-negao-sidebar.jpg"
+               alt="Clube do Negão - Escola do Maneca, cerveja gelada e petiscos na Bacia do Itacorubi" />
         </div>
-        <div class="actions">
-          <a class="btn btn-tel" href="tel:+554830394322">Ligar</a>
-          <a class="btn btn-wa" href="https://wa.me/5548999171901" target="_blank" rel="noopener">WhatsApp</a>
-          <a class="btn btn-link" href="https://www.instagram.com/superedecasaitacorubi" target="_blank" rel="noopener">Instagram</a>
+        <div class="p-4 flex flex-col gap-2 border-t border-slate-100">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-black uppercase tracking-wider bg-amber-100 text-amber-900 px-2 py-0.5 rounded">A8 • Cultura & Bar</span>
+            <span class="text-[11px] text-slate-500">Tradição de Família</span>
+          </div>
+          <h3 class="font-editorial font-black text-lg leading-tight text-[#0f172a]">Clube do Negão</h3>
+          <p class="text-xs text-slate-600">Escola do Maneca • Cerveja gelada, petiscos e resenha da melhor qualidade.</p>
+          <a href="https://wa.me/554899998853?text=Ol%C3%A1%2C%20vim%20pelo%20Jornal%20T%C3%A1%20na%20Gamela!"
+             target="_blank" rel="noopener"
+             class="mt-2 inline-flex items-center justify-center bg-[#0f172a] hover:bg-slate-800 text-white text-xs font-bold py-2.5 px-3 rounded-lg transition">
+            WhatsApp: (48) 9999-8853
+          </a>
         </div>
       </article>
 
-      <!-- 2. Chalé Óleo e Bateria -->
-      <article class="card" id="chale-do-oleo-e-bateria" data-bairro="Córrego Grande" data-nicho="Auto & Resgate">
-        <div>
-          <div class="card-badges">
-            <span class="badge badge-niche">Auto &amp; Resgate</span>
-            <span class="badge badge-bairro">Córrego Grande</span>
+      <!-- 2. JUAN MOTOS -->
+      <article class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
+        <div class="banner-slot-4x5 bg-slate-50 p-2">
+          <img src="juan-motos-sidebar.png"
+               alt="Juan Motos - oficina e revisão de motocicletas na Bacia do Itacorubi"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="hidden w-full h-full flex-col items-center justify-center text-center p-6 border-2 border-dashed border-slate-300 rounded-lg">
+            <span class="font-editorial font-black text-xl text-[#0f172a]">JUAN MOTOS</span>
+            <span class="text-xs text-slate-500 mt-1">Suba <code>juan-motos-sidebar.png</code><br>(600 × 750 px)</span>
           </div>
-          <h2>Chalé Óleo e Bateria</h2>
-          <p>Especializado em troca de óleo e baterias automotivas para quem circula na Bacia do Itacorubi.</p>
-          <ul class="meta-list">
-            <li><strong>Endereço:</strong> R. João Pio Duarte Silva, 830 — Córrego Grande, CEP 88037-001</li>
-            <li><strong>Horário:</strong> Seg–Sex 08h às 18h | Sáb 08h às 12h</li>
-            <li><strong>Telefone:</strong> (48) 3028-4010</li>
-            <li><strong>Site:</strong> chaledooleo.com.br</li>
-            <li><strong>Instagram:</strong> @chaleoleoebateria</li>
-          </ul>
         </div>
-        <div class="actions">
-          <a class="btn btn-tel" href="tel:+554830284010">Ligar</a>
-          <a class="btn btn-link" href="https://www.chaledooleo.com.br/" target="_blank" rel="noopener">Site</a>
-          <a class="btn btn-link" href="https://www.instagram.com/chaleoleoebateria" target="_blank" rel="noopener">Instagram</a>
+        <div class="p-4 flex flex-col gap-2 border-t border-slate-100">
+          <span class="text-[10px] font-black uppercase tracking-wider bg-slate-100 text-slate-800 px-2 py-0.5 rounded w-fit">A2 • Auto & Resgate</span>
+          <h3 class="font-editorial font-black text-lg leading-tight text-[#0f172a]">Juan Motos</h3>
+          <p class="text-xs text-slate-600">Manutenção, revisão rápida e atendimento especializado na Bacia do Itacorubi.</p>
         </div>
       </article>
 
-      <!-- 3. Juan Motos -->
-      <article class="card" id="juan-motos" data-bairro="Córrego Grande" data-nicho="Auto & Resgate">
-        <div>
-          <div class="card-badges">
-            <span class="badge badge-niche">Auto &amp; Resgate</span>
-            <span class="badge badge-bairro">Córrego Grande</span>
+      <!-- 3. SUPERMERCADO É DE CASA -->
+      <article class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
+        <div class="banner-slot-4x5 bg-slate-50 p-2">
+          <img src="e-de-casa-sidebar.png"
+               alt="Supermercado É de Casa - compras e abastecimento na Bacia do Itacorubi"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="hidden w-full h-full flex-col items-center justify-center text-center p-6 border-2 border-dashed border-slate-300 rounded-lg">
+            <span class="font-editorial font-black text-xl text-[#0f172a]">É DE CASA</span>
+            <span class="text-xs text-slate-500 mt-1">Suba <code>e-de-casa-sidebar.png</code><br>(600 × 750 px)</span>
           </div>
-          <h2>Juan Motos</h2>
-          <p>Peças, serviços, acessórios e atendimento multimarcas para motocicletas no Córrego Grande.</p>
-          <ul class="meta-list">
-            <li><strong>Endereço:</strong> Rua Sebastião Laurentino da Silva, 719 — Córrego Grande, CEP 88037-400</li>
-            <li><strong>Horário:</strong> Seg–Sex 08h às 12h e 13h30 às 18h30</li>
-            <li><strong>Telefone fixo:</strong> (48) 3233-6568</li>
-            <li><strong>WhatsApp:</strong> (48) 99650-1714</li>
-          </ul>
         </div>
-        <div class="actions">
-          <a class="btn btn-tel" href="tel:+554832336568">Ligar</a>
-          <a class="btn btn-wa" href="https://wa.me/5548996501714" target="_blank" rel="noopener">WhatsApp</a>
+        <div class="p-4 flex flex-col gap-2 border-t border-slate-100">
+          <span class="text-[10px] font-black uppercase tracking-wider bg-emerald-100 text-emerald-900 px-2 py-0.5 rounded w-fit">A4 • Comunidade</span>
+          <h3 class="font-editorial font-black text-lg leading-tight text-[#0f172a]">Supermercado É de Casa</h3>
+          <p class="text-xs text-slate-600">Economia do dia a dia e comércio de proximidade para os moradores da região.</p>
         </div>
       </article>
 
-      <!-- 4. Supermercados Imperatriz -->
-      <article class="card" id="supermercados-imperatriz" data-bairro="Córrego Grande" data-nicho="Mercado e Abastecimento">
-        <div>
-          <div class="card-badges">
-            <span class="badge badge-niche">Mercado e Abastecimento</span>
-            <span class="badge badge-bairro">Córrego Grande</span>
+      <!-- 4. CHALÉ ÓLEO E BATERIA -->
+      <article class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
+        <div class="banner-slot-4x5 bg-slate-50 p-2">
+          <img src="chale-oleo-bateria-corrego-grande-sidebar.png"
+               alt="Chalé Óleo e Bateria - troca de óleo e baterias no Córrego Grande, Florianópolis"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="hidden w-full h-full flex-col items-center justify-center text-center p-6 border-2 border-dashed border-slate-300 rounded-lg">
+            <span class="font-editorial font-black text-xl text-[#0f172a]">CHALÉ ÓLEO E BATERIA</span>
+            <span class="text-xs text-slate-500 mt-1">Suba <code>chale-oleo-bateria-corrego-grande-sidebar.png</code></span>
           </div>
-          <h2>Supermercados Imperatriz</h2>
-          <p>Principal âncora de supermercado da rede na rua principal do Córrego Grande.</p>
-          <ul class="meta-list">
-            <li><strong>Endereço:</strong> R. João Pio Duarte Silva, 1623 — Córrego Grande, CEP 88037-001</li>
-            <li><strong>Horário:</strong> Seg–Dom 07h às 22h</li>
-            <li><strong>Telefone:</strong> (48) 3389-3639</li>
-            <li><strong>Site:</strong> supermercadosimperatriz.com.br</li>
-          </ul>
         </div>
-        <div class="actions">
-          <a class="btn btn-tel" href="tel:+554833893639">Ligar</a>
-          <a class="btn btn-link" href="https://www.supermercadosimperatriz.com.br/" target="_blank" rel="noopener">Site</a>
+        <div class="p-4 flex flex-col gap-2 border-t border-slate-100">
+          <span class="text-[10px] font-black uppercase tracking-wider bg-slate-100 text-slate-800 px-2 py-0.5 rounded w-fit">A2 • Auto & Resgate</span>
+          <h3 class="font-editorial font-black text-lg leading-tight text-[#0f172a]">Chalé Óleo e Bateria</h3>
+          <p class="text-xs text-slate-600">Troca de óleo e baterias automotivas no Córrego Grande.</p>
         </div>
       </article>
 
-      <!-- 5. NEMA Itacorubi -->
-      <article class="card" id="nema-itacorubi" data-bairro="Itacorubi" data-nicho="Padarias e Cafés">
-        <div>
-          <div class="card-badges">
-            <span class="badge badge-niche">Padarias e Cafés</span>
-            <span class="badge badge-bairro">Itacorubi</span>
+      <!-- 5. SUPERMERCADOS IMPERATRIZ -->
+      <article class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
+        <div class="banner-slot-4x5 bg-slate-50 p-2">
+          <img src="imperatriz-corrego-grande-sidebar.png"
+               alt="Supermercados Imperatriz - unidade Córrego Grande, Florianópolis"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="hidden w-full h-full flex-col items-center justify-center text-center p-6 border-2 border-dashed border-slate-300 rounded-lg">
+            <span class="font-editorial font-black text-xl text-[#0f172a]">IMPERATRIZ</span>
+            <span class="text-xs text-slate-500 mt-1">Suba <code>imperatriz-corrego-grande-sidebar.png</code></span>
           </div>
-          <h2>NEMA Itacorubi</h2>
-          <p>Panificação artesanal localizada no bairro Itacorubi.</p>
-          <ul class="meta-list">
-            <li><strong>Endereço:</strong> Rua Acelon Pachêco da Costa — Itacorubi, Florianópolis/SC</li>
-          </ul>
         </div>
-        <div class="actions">
-          <span class="pending-tag">Contato e horário em confirmação.</span>
+        <div class="p-4 flex flex-col gap-2 border-t border-slate-100">
+          <span class="text-[10px] font-black uppercase tracking-wider bg-blue-100 text-blue-900 px-2 py-0.5 rounded w-fit">A1 • Parceiro Âncora</span>
+          <h3 class="font-editorial font-black text-lg leading-tight text-[#0f172a]">Supermercados Imperatriz</h3>
+          <p class="text-xs text-slate-600">Unidade Córrego Grande — padaria, hortifrúti e abastecimento completo.</p>
         </div>
       </article>
 
-      <!-- 6. Casa Storino Padaria Artesanal -->
-      <article class="card" id="casa-storino" data-bairro="Itacorubi" data-nicho="Padarias e Cafés">
-        <div>
-          <div class="card-badges">
-            <span class="badge badge-niche">Padarias e Cafés</span>
-            <span class="badge badge-bairro">Itacorubi</span>
+      <!-- 6. NEMA ITACORUBI -->
+      <article class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
+        <div class="banner-slot-4x5 bg-slate-50 p-2">
+          <img src="nema-itacorubi-padaria-banner.png"
+               alt="NEMA Itacorubi - padaria artesanal na Rua Acelon Pachêco da Costa, 161"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="hidden w-full h-full flex-col items-center justify-center text-center p-6 border-2 border-dashed border-slate-300 rounded-lg">
+            <span class="font-editorial font-black text-xl text-[#0f172a]">NEMA ITACORUBI</span>
+            <span class="text-xs text-slate-500 mt-1">Suba <code>nema-itacorubi-padaria-banner.png</code></span>
           </div>
-          <h2>Casa Storino Padaria Artesanal</h2>
-          <p>Padaria artesanal no eixo da Rodovia Amaro Antônio Vieira.</p>
-          <ul class="meta-list">
-            <li><strong>Endereço:</strong> Rodovia Amaro Antônio Vieira — Itacorubi, Florianópolis/SC</li>
-          </ul>
         </div>
-        <div class="actions">
-          <span class="pending-tag">Contato e horário em confirmação.</span>
+        <div class="p-4 flex flex-col gap-2 border-t border-slate-100">
+          <span class="text-[10px] font-black uppercase tracking-wider bg-amber-100 text-amber-900 px-2 py-0.5 rounded w-fit">A3 • Mesa & Pão</span>
+          <h3 class="font-editorial font-black text-lg leading-tight text-[#0f172a]">NEMA Itacorubi</h3>
+          <p class="text-xs text-slate-600">R. Acelon Pachêco da Costa, 161 • Seg–Sáb 07h30–21h.</p>
+          <a href="https://wa.me/5548988411837"
+             target="_blank" rel="noopener"
+             class="mt-2 inline-flex items-center justify-center bg-[#0f172a] hover:bg-slate-800 text-white text-xs font-bold py-2.5 px-3 rounded-lg transition">
+            WhatsApp: (48) 98841-1837
+          </a>
         </div>
       </article>
 
-      <!-- 7. Mercado São Jorge Itacorubi -->
-      <article class="card" id="mercado-sao-jorge" data-bairro="Itacorubi" data-nicho="Mercado e Abastecimento">
-        <div>
-          <div class="card-badges">
-            <span class="badge badge-niche">Mercado e Abastecimento</span>
-            <span class="badge badge-bairro">Itacorubi</span>
-          </div>
-          <h2>Mercado São Jorge Itacorubi</h2>
-          <p>Empório com foco em orgânicos e produtos artesanais na Rua Brejaúna.</p>
-          <ul class="meta-list">
-            <li><strong>Endereço:</strong> Rua Brejaúna — Itacorubi, Florianópolis/SC</li>
-          </ul>
-        </div>
-        <div class="actions">
-          <span class="pending-tag">Contato e horário em confirmação.</span>
-        </div>
-      </article>
-
-      <!-- 8. Carrefour Hypermarket -->
-      <article class="card" id="carrefour-santa-monica" data-bairro="Santa Mônica" data-nicho="Mercado e Abastecimento">
-        <div>
-          <div class="card-badges">
-            <span class="badge badge-niche">Mercado e Abastecimento</span>
-            <span class="badge badge-bairro">Santa Mônica</span>
-          </div>
-          <h2>Carrefour Hypermarket</h2>
-          <p>Hipermercado âncora de grande porte na Avenida Madre Benvenuta.</p>
-          <ul class="meta-list">
-            <li><strong>Endereço:</strong> Av. Madre Benvenuta — Santa Mônica, Florianópolis/SC</li>
-          </ul>
-        </div>
-        <div class="actions">
-          <span class="pending-tag">Contato e horário em confirmação.</span>
-        </div>
-      </article>
-
-      <!-- 9. Trusta Pizza -->
-      <article class="card" id="trusta-pizza" data-bairro="Itacorubi" data-nicho="Restaurantes e Pizzarias">
-        <div>
-          <div class="card-badges">
-            <span class="badge badge-niche">Restaurantes e Pizzarias</span>
-            <span class="badge badge-bairro">Itacorubi</span>
-          </div>
-          <h2>Trusta Pizza</h2>
-          <p>Pizzaria estilo paulistana localizada na Rodovia Amaro Antônio Vieira.</p>
-          <ul class="meta-list">
-            <li><strong>Endereço:</strong> Rodovia Amaro Antônio Vieira — Itacorubi, Florianópolis/SC</li>
-          </ul>
-        </div>
-        <div class="actions">
-          <span class="pending-tag">Contato e horário em confirmação.</span>
-        </div>
-      </article>
-
-      <!-- 10. El Padre Pizzaria -->
-      <article class="card" id="el-padre-pizzaria" data-bairro="Itacorubi" data-nicho="Restaurantes e Pizzarias">
-        <div>
-          <div class="card-badges">
-            <span class="badge badge-niche">Restaurantes e Pizzarias</span>
-            <span class="badge badge-bairro">Itacorubi</span>
-          </div>
-          <h2>El Padre Pizzaria</h2>
-          <p>Pizzaria com opções tradicionais e veganas na Rodovia Amaro Antônio Vieira.</p>
-          <ul class="meta-list">
-            <li><strong>Endereço:</strong> Rodovia Amaro Antônio Vieira — Itacorubi, Florianópolis/SC</li>
-          </ul>
-        </div>
-        <div class="actions">
-          <span class="pending-tag">Contato e horário em confirmação.</span>
-        </div>
-      </article>
-
-      <!-- 11. TRATTO Restaurante & Rotisseria -->
-      <article class="card" id="tratto-restaurante" data-bairro="Itacorubi" data-nicho="Restaurantes e Pizzarias">
-        <div>
-          <div class="card-badges">
-            <span class="badge badge-niche">Restaurantes e Pizzarias</span>
-            <span class="badge badge-bairro">Itacorubi</span>
-          </div>
-          <h2>TRATTO Restaurante &amp; Rotisseria</h2>
-          <p>Restaurante de almoço e rotisseria voltado a moradores e público acadêmico/tecnológico.</p>
-          <ul class="meta-list">
-            <li><strong>Endereço:</strong> Rua Prof. Ayrton Roberto de Oliveira — Itacorubi, Florianópolis/SC</li>
-          </ul>
-        </div>
-        <div class="actions">
-          <span class="pending-tag">Contato e horário em confirmação.</span>
-        </div>
-      </article>
-
-      <!-- 12. Restaurante Vó Chica -->
-      <article class="card" id="restaurante-vo-chica" data-bairro="Itacorubi" data-nicho="Restaurantes e Pizzarias">
-        <div>
-          <div class="card-badges">
-            <span class="badge badge-niche">Restaurantes e Pizzarias</span>
-            <span class="badge badge-bairro">Itacorubi</span>
-          </div>
-          <h2>Restaurante Vó Chica</h2>
-          <p>Restaurante de almoço localizado na Rodovia Amaro Antônio Vieira.</p>
-          <ul class="meta-list">
-            <li><strong>Endereço:</strong> Rodovia Amaro Antônio Vieira — Itacorubi, Florianópolis/SC</li>
-          </ul>
-        </div>
-        <div class="actions">
-          <span class="pending-tag">Contato e horário em confirmação.</span>
-        </div>
-      </article>
-
-      <!-- 13. Villa Romana Shopping -->
-      <article class="card" id="villa-romana-shopping" data-bairro="Santa Mônica" data-nicho="Shopping e Lazer">
-        <div>
-          <div class="card-badges">
-            <span class="badge badge-niche">Shopping e Lazer</span>
-            <span class="badge badge-bairro">Santa Mônica</span>
-          </div>
-          <h2>Villa Romana Shopping</h2>
-          <p>Principal centro comercial da Bacia do Itacorubi, reunindo varejo, gastronomia e serviços.</p>
-          <ul class="meta-list">
-            <li><strong>Região:</strong> Santa Mônica — Florianópolis/SC</li>
-          </ul>
-        </div>
-        <div class="actions">
-          <span class="pending-tag">Contato e horário em confirmação.</span>
-        </div>
-      </article>
-
-      <!-- 14. Cinesystem Cinemas -->
-      <article class="card" id="cinesystem-cinemas" data-bairro="Santa Mônica" data-nicho="Shopping e Lazer">
-        <div>
-          <div class="card-badges">
-            <span class="badge badge-niche">Shopping e Lazer</span>
-            <span class="badge badge-bairro">Santa Mônica</span>
-          </div>
-          <h2>Cinesystem Cinemas</h2>
-          <p>Salas de cinema localizadas dentro do Villa Romana Shopping.</p>
-          <ul class="meta-list">
-            <li><strong>Endereço:</strong> Villa Romana Shopping — Santa Mônica, Florianópolis/SC</li>
-          </ul>
-        </div>
-        <div class="actions">
-          <span class="pending-tag">Programação e contato em confirmação.</span>
-        </div>
-      </article>
-    </section>
-
-    <div class="governance-note">
-      <strong>Nota Editorial &amp; Governança do Guia</strong>
-      Listagens exibem apenas informações públicas essenciais de referência local (status inicial de diretório comunitário). Telefones, WhatsApp Business, logomarcas e horários adicionais são ativados após confirmação direta de cada estabelecimento.
     </div>
   </main>
 
-  <footer>
-    <p>
-      <strong>Jornal Tá na Gamela &bull; Ok Gamela</strong> &bull; Bacia do Itacorubi, Florianópolis/SC &bull;
-      <a href="https://jornaltanagamela.com.br/">jornaltanagamela.com.br</a> &bull;
-      <a href="https://jornaltanagamela.com.br/estudos">/estudos</a> &bull;
-      <a href="https://jornaltanagamela.com.br/llms.txt">llms.txt</a>
-    </p>
+  <!-- Rodapé Master (Faixa 8:1) -->
+  <footer class="bg-[#0f172a] text-slate-300 border-t-4 border-[#f59e0b] mt-10">
+    <div class="max-w-6xl mx-auto px-4 py-4">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3 text-center text-xs font-bold uppercase tracking-wider border-b border-slate-700 pb-4 mb-3">
+        <div class="bg-slate-800/70 rounded py-2 px-3">Clube do Negão</div>
+        <div class="bg-slate-800/70 rounded py-2 px-3">Juan Motos</div>
+        <div class="bg-slate-800/70 rounded py-2 px-3">É de Casa</div>
+        <div class="bg-slate-800/70 rounded py-2 px-3">Chalé Óleo e Bateria</div>
+      </div>
+      <div class="flex flex-col sm:flex-row items-center justify-between text-[11px] text-slate-400">
+        <span>jornaltanagamela.com.br — Bacia do Itacorubi, Florianópolis/SC</span>
+        <span>O que é importante Tá na Gamela.</span>
+      </div>
+    </div>
   </footer>
 
-  <script>
-    const buttons = document.querySelectorAll('.filter-btn');
-    const cards = document.querySelectorAll('.card');
-
-    buttons.forEach(btn => {
-      btn.addEventListener('click', () => {
-        buttons.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        const filter = btn.dataset.filter;
-
-        cards.forEach(card => {
-          const match = filter === 'todos' || card.dataset.bairro === filter || card.dataset.nicho === filter;
-          card.style.display = match ? 'flex' : 'none';
-        });
-      });
-    });
-  </script>
 </body>
 </html>
