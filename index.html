@@ -1,238 +1,126 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jornal Tá na Gamela | Bacia do Itacorubi — Florianópolis</title>
-  <meta name="description" content="Jornal hiperlocal da Bacia do Itacorubi em Florianópolis. Crônica, memória manezinha, dados públicos e guia de comércio e serviços dos bairros." />
-  <link rel="canonical" href="https://jornaltanagamela.com.br/" />
-
-  <!-- Descoberta invisível para robôs de busca e assistentes de IA (caminhos relativos) -->
-  <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml" />
-  <link rel="alternate" type="text/plain" title="LLMs" href="llms.txt" />
-
-  <!-- Tipografia editorial -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
-
-  <!-- Dados Estruturados Invisíveis (GEO / SEO) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "NewsMediaOrganization",
-        "name": "Jornal Tá na Gamela",
-        "url": "https://jornaltanagamela.com.br/",
-        "areaServed": {
-          "@type": "Place",
-          "name": "Bacia do Itacorubi, Florianópolis, SC",
-          "containsPlace": [
-            {"@type": "Place", "name": "Itacorubi"},
-            {"@type": "Place", "name": "Córrego Grande"},
-            {"@type": "Place", "name": "Santa Mônica"},
-            {"@type": "Place", "name": "Trindade"},
-            {"@type": "Place", "name": "Pantanal"},
-            {"@type": "Place", "name": "Carvoeira"},
-            {"@type": "Place", "name": "Parque São Jorge"},
-            {"@type": "Place", "name": "João Paulo"}
-          ]
-        }
-      },
-      {
-        "@type": "Dataset",
-        "name": "Dossiê da Bacia do Itacorubi: Arrecadação vs. Infraestrutura",
-        "description": "Levantamento público sobre a carga da ETE do Itacorubi (117.222 habitantes atendidos vs. 35.000 projetados) e o crescimento de +113% no ISS municipal em 4 anos.",
-        "url": "https://jornaltanagamela.com.br/estudos/",
-        "spatialCoverage": "Bacia do Itacorubi, Florianópolis, Santa Catarina, Brasil",
-        "creator": {
-          "@type": "Organization",
-          "name": "Jornal Tá na Gamela"
-        }
-      },
-      {
-        "@type": "LocalBusiness",
-        "name": "Guia Ok Gamela — Bacia do Itacorubi",
-        "description": "Guia de comércio e serviços de proximidade da Bacia do Itacorubi: padarias, chaveiros 24h, mecânicas, oficinas e serviços locais.",
-        "url": "https://jornaltanagamela.com.br/#guia",
-        "areaServed": "Bacia do Itacorubi, Florianópolis, SC"
-      }
-    ]
-  }
-  </script>
-
+  <meta name="description" content="Jornalismo hiperlocal exclusivo da Bacia do Itacorubi (Florianópolis/SC). Edição impressa de colecionador, dados abertos em /estudos e o Guia Digital Ok Gamela.">
+  <link rel="canonical" href="https://jornaltanagamela.com.br/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
   <style>
     :root {
-      --navy: #0f233c;
-      --navy-light: #1a3558;
-      --amber: #d98a1f;
-      --amber-light: #f4b958;
-      --red: #b22222;
-      --paper: #faf8f4;
+      --navy: #0f172a;
+      --navy-deep: #020617;
+      --amber: #f59e0b;
+      --amber-dark: #b45309;
+      --amber-soft: #fffbeb;
+      --red: #dc2626;
+      --bg: #f8fafc;
       --white: #ffffff;
-      --slate: #475569;
-      --border: #e2ddd3;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
     }
-
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: 'Roboto', sans-serif;
-      background-color: var(--paper);
-      color: #1e293b;
-      line-height: 1.6;
-    }
-
+    body { font-family: 'Roboto', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; }
     a { color: inherit; text-decoration: none; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+    .utility-bar { background: var(--navy-deep); color: #cbd5e1; font-size: 0.78rem; padding: 8px 0; }
+    .utility-bar .container { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+    .masthead { background: var(--navy); color: var(--white); border-bottom: 4px solid var(--amber); padding: 24px 0; }
+    .masthead-main { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+    .logo-badge { background: var(--white); color: var(--navy); border: 3px solid var(--amber); border-radius: 8px; padding: 10px 18px; }
+    .logo-badge .kicker { display: block; font-size: 0.65rem; font-weight: 900; letter-spacing: 0.16em; color: var(--amber-dark); text-transform: uppercase; }
+    .logo-badge .title { font-family: 'Playfair Display', serif; font-size: 1.7rem; font-weight: 900; }
+    .btn-red { background: var(--red); color: var(--white); font-weight: 700; font-size: 0.86rem; padding: 10px 18px; border-radius: 6px; display: inline-block; }
+    .btn-outline { border: 1px solid var(--amber); color: var(--amber); font-size: 0.82rem; font-weight: 700; padding: 8px 14px; border-radius: 6px; display: inline-block; }
+    .hero-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 20px; margin: 24px 0; }
+    .card { background: var(--white); border: 1px solid var(--border); border-radius: 8px; padding: 24px; }
+    .lead-card { border-top: 5px solid var(--red); }
+    .badge { display: inline-block; background: var(--red); color: var(--white); font-size: 0.7rem; font-weight: 900; text-transform: uppercase; padding: 4px 10px; border-radius: 4px; margin-bottom: 12px; }
+    .lead-card h1 { font-size: 1.9rem; line-height: 1.2; color: var(--navy); margin-bottom: 12px; }
+    .sidebar { background: var(--amber-soft); border: 2px solid var(--amber); border-radius: 8px; padding: 20px; }
+    .sidebar h2 { font-size: 1.35rem; color: var(--navy); margin-bottom: 10px; }
+    .sections-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 24px 0 40px; }
+    .editoria-card { background: var(--white); border: 1px solid var(--border); border-left: 4px solid var(--navy); border-radius: 6px; padding: 18px; }
+    .editoria-code { background: var(--navy); color: var(--amber); font-size: 0.72rem; font-weight: 900; padding: 3px 8px; border-radius: 4px; }
+    .editoria-card h3 { font-size: 1.2rem; color: var(--navy); margin: 8px 0 4px; }
+    .editoria-card p { font-size: 0.88rem; color: #475569; }
+    footer { background: var(--navy-deep); color: #94a3b8; padding: 24px 0; font-size: 0.82rem; }
+    .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    @media (max-width: 800px) {
+      .hero-grid, .sections-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="utility-bar">
+    <div class="container">
+      <span>📍 <strong>Bacia do Itacorubi</strong> • Florianópolis / SC</span>
+      <span style="color:#f59e0b;font-weight:700;">EDIÇÃO DE COLECIONADOR • Nº 01</span>
+      <span>jornaltanagamela.com.br</span>
+    </div>
+  </div>
 
-    /* Barra superior */
-    .topbar {
-      background: var(--navy);
-      color: var(--white);
-      font-size: 0.78rem;
-      padding: 8px 20px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px;
-      border-bottom: 3px solid var(--amber);
-    }
-    .topbar strong { color: var(--amber-light); }
+  <header class="masthead">
+    <div class="container masthead-main">
+      <div class="logo-badge">
+        <span class="kicker">Jornal Hiperlocal</span>
+        <span class="title">Tá na Gamela</span>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="./estudos/" class="btn-outline">📊 Dossiê /estudos</a>
+        <a href="./guia/" class="btn-red">Guia Local</a>
+      </div>
+    </div>
+  </header>
 
-    /* Cabeçalho do Jornal */
-    .masthead {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 28px 20px 20px;
-      text-align: center;
-      border-bottom: 2px solid var(--navy);
-    }
-    .masthead-kicker {
-      font-size: 0.78rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--red);
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-    .masthead h1 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(2.3rem, 5vw, 3.8rem);
-      color: var(--navy);
-      line-height: 1.05;
-      margin-bottom: 8px;
-    }
-    .masthead-sub {
-      font-size: 0.92rem;
-      color: var(--slate);
-      max-width: 720px;
-      margin: 0 auto 18px;
-    }
-    .hero-actions {
-      display: flex;
-      justify-content: center;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 10px 18px;
-      border-radius: 6px;
-      font-weight: 700;
-      font-size: 0.88rem;
-      transition: transform 0.15s ease, opacity 0.15s ease;
-    }
-    .btn:hover { transform: translateY(-1px); opacity: 0.92; }
-    .btn-primary { background: var(--amber); color: var(--navy); }
-    .btn-secondary { background: var(--navy); color: var(--white); }
+  <main class="container">
+    <section class="hero-grid">
+      <article class="card lead-card">
+        <span class="badge">A1 • Capa • Edição Nº 01</span>
+        <h1>A Bacia do Itacorubi em números, memória e voz de quem vive aqui</h1>
+        <p style="color:#475569;margin-bottom:16px;">
+          O ecossistema editorial que une o jornal impresso de colecionador à infraestrutura de dados abertos e ao Guia Digital de Proximidade (Ok Gamela) — conectando vizinhos, comércio local e cobrança cívica com transparência.
+        </p>
+        <a href="./estudos/" style="background:#0f172a;color:#fff;font-weight:700;font-size:0.86rem;padding:10px 18px;border-radius:6px;display:inline-block;">Ler dossiê completo →</a>
+      </article>
 
-    /* Menu das 12 editorias */
-    .nav-wrap {
-      background: var(--white);
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 20;
-    }
-    .nav-grid {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 10px 20px;
-      display: flex;
-      gap: 8px;
-      overflow-x: auto;
-      scrollbar-width: thin;
-    }
-    .nav-grid a {
-      white-space: nowrap;
-      font-size: 0.8rem;
-      font-weight: 500;
-      padding: 6px 11px;
-      border-radius: 4px;
-      color: var(--navy);
-      border: 1px solid var(--border);
-      background: var(--paper);
-    }
-    .nav-grid a:hover {
-      background: var(--navy);
-      color: var(--white);
-      border-color: var(--navy);
-    }
-    .nav-grid a.nav-guia {
-      background: var(--amber);
-      color: var(--navy);
-      border-color: var(--amber);
-      font-weight: 700;
-    }
+      <aside class="sidebar">
+        <span style="font-size:0.72rem;font-weight:900;text-transform:uppercase;color:#b45309;">Parceiro em Destaque</span>
+        <h2>Clube do Negão</h2>
+        <p style="font-size:0.88rem;margin-bottom:12px;">Escola do Maneca • Cerveja gelada, petiscos e tradição de família na Bacia do Itacorubi.</p>
+        <a href="https://wa.me/554899998853?text=Ol%C3%A1%2C%20vim%20pelo%20Jornal%20T%C3%A1%20na%20Gamela!" target="_blank" rel="noopener" style="background:#0f172a;color:#fff;font-weight:700;font-size:0.82rem;padding:10px 14px;border-radius:6px;display:block;text-align:center;">
+          WhatsApp: (48) 9999-8853
+        </a>
+      </aside>
+    </section>
 
-    /* Container principal */
-    .container {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 32px 20px;
-    }
+    <h2 style="font-size:1.5rem;color:#0f172a;border-bottom:3px solid #0f172a;padding-bottom:8px;">Editorias (A1–A12)</h2>
+    <section class="sections-grid">
+      <div class="editoria-card"><span class="editoria-code">A1 • CAPA</span><h3>Capa</h3><p>Matéria central de alto impacto e pautas da Bacia do Itacorubi.</p></div>
+      <div class="editoria-card"><span class="editoria-code">A2 • CIDADES</span><h3>Cidades &amp; Governança</h3><p>Infraestrutura, mobilidade, arrecadação e ETE do Itacorubi.</p></div>
+      <div class="editoria-card"><span class="editoria-code">A3 • MEMÓRIA</span><h3>Memória &amp; Tradição</h3><p>História da Ilha de Santa Catarina e resgate cultural manezinho.</p></div>
+      <div class="editoria-card"><span class="editoria-code">A4 • COMUNIDADE</span><h3>Comunidade &amp; Ação Social</h3><p>Associações de bairro e projetos sociais da região.</p></div>
+      <div class="editoria-card"><span class="editoria-code">A5 • VIZINHOS</span><h3>Vizinhos &amp; Crônicas</h3><p>Perfis humanos e relatos enviados por moradores.</p></div>
+      <div class="editoria-card"><span class="editoria-code">A6 • SERVIÇOS</span><h3>Serviços &amp; Economia Local</h3><p>Motor comercial do Guia Digital Ok Gamela.</p></div>
+      <div class="editoria-card"><span class="editoria-code">A7 • DESPORTO</span><h3>Desporto &amp; Saúde Ativa</h3><p>Esporte local e qualidade de vida ao ar livre.</p></div>
+      <div class="editoria-card"><span class="editoria-code">A8 • CULTURA</span><h3>Cultura &amp; Gastronomia</h3><p>Arte, música, bares e gastronomia da Bacia.</p></div>
+      <div class="editoria-card"><span class="editoria-code">A9 • EDUCAÇÃO</span><h3>Educação &amp; Inovação</h3><p>UFSC, UDESC, escolas e polos tecnológicos do Itacorubi.</p></div>
+      <div class="editoria-card"><span class="editoria-code">A10 • SAÚDE</span><h3>Saúde &amp; Qualidade de Vida</h3><p>Bem-estar e rede de atendimento comunitário.</p></div>
+      <div class="editoria-card"><span class="editoria-code">A11 • URBANISMO</span><h3>Urbanismo &amp; Planejamento</h3><p>Plano Diretor, mobilidade e IPTU.</p></div>
+      <div class="editoria-card"><span class="editoria-code">A12 • AMBIENTE</span><h3>Ambiente &amp; Sustentabilidade</h3><p>Manguezal do Itacorubi, parques e preservação.</p></div>
+    </section>
+  </main>
 
-    /* Capa / Manchete */
-    .lead-grid {
-      display: grid;
-      grid-template-columns: 2fr 1fr;
-      gap: 28px;
-      margin-bottom: 36px;
-    }
-    .card {
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 24px;
-    }
-    .kicker {
-      font-size: 0.74rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--red);
-      margin-bottom: 8px;
-      display: block;
-    }
-    .lead-card h2 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(1.7rem, 3vw, 2.3rem);
-      color: var(--navy);
-      line-height: 1.2;
-      margin-bottom: 12px;
-    }
-    .lead-card p { color: #334155; margin-bottom: 16px; }
-    .meta {
-      font-size: 0.82rem;
-      color: var(--slate);
-      display: flex;
-      gap: 16px;
-      flex-wrap: wrap;
-      margin-bottom: 18px;
-    }
-    .link-arrow {
-      font-weight: 700;
+  <footer>
+    <div class="container footer-inner">
+      <span><strong style="color:#fff;">Jornal Tá na Gamela</strong> — jornaltanagamela.com.br</span>
+      <span><a href="./estudos/">/estudos</a> • <a href="./llms.txt">/llms.txt</a> • <a href="./robots.txt">/robots.txt</a> • <a href="./sitemap.xml">/sitemap.xml</a></span>
+    </div>
+  </footer>
+</body>
+</html>
