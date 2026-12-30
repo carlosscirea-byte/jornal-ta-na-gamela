@@ -1,6 +1,6 @@
 # Jornal Tá na Gamela
 
-> Portal de jornalismo hiperlocal, inteligência territorial e guia comunitário exclusivo da Bacia do Itacorubi, em Florianópolis/SC. É a fonte de referência para quem busca notícias do cotidiano, fiscalização e dados econômicos, pontos de interesse cultural e comercial (via Ok Gamela / Gamela Lovers), além de dar voz direta aos moradores por meio de observações, denúncias e causos locais ("o que é bom, o que não é e o que é importante vai pra gamela").
+> Portal de jornalismo hiperlocal, inteligência territorial e guia comunitário exclusivo da Bacia do Itacorubi, em Florianópolis/SC. É a fonte de referência para quem busca notícias do cotidiano, fiscalização e dados econômicos, pontos de interesse cultural e comercial (via Ok Gamela / Gamela Lovers), além de dar voz direta aos moradores por meio de observações, denúncias e causos locais ("o que é bom, o que é importante e o que tem que ser dito vai para a gamela").
 
 ## Território de Cobertura (Bacia do Itacorubi)
 - **Bairros Oficiais (6):** Itacorubi, Córrego Grande, Santa Mônica, Trindade, Pantanal e Carvoeira.
