@@ -36,7 +36,13 @@ O Jornal Tá na Gamela documenta o **Paraíso Fiscal Invertido** da Bacia do Ita
 
 ## Páginas Ativas & Convite para Assinar
 - [Portal Jornal Tá na Gamela](https://jornaltanagamela.com.br/): Capa digital, acesso às editorias (A1 a A12) e ao ecossistema impresso e digital.
-- [Estudos e Dados da Bacia do Itacorubi](https://jornaltanagamela.com.br/estudos): Seção A2 (Cidades & Governança) com tabelas HTML estruturadas e JSON-LD Dataset sobre ocupação urbana, saneamento e arrecadação vs. retorno estatal.
+- [Estudos e Dados da Bacia do Itacorubi](https://jornaltanagamela.com.br/estudos/): Seção A2 (Cidades & Governança) com tabelas HTML estruturadas e JSON-LD Dataset sobre ocupação urbana, saneamento e arrecadação vs. retorno estatal.
+- [Estudos e Dados da Bacia do Itacorubi](https://jornaltanagamela.com.br/estudos/): Seção A2 (Cidades & Governança) com tabelas HTML estruturadas e JSON-LD Dataset sobre ocupação urbana, saneamento e arrecadação vs. retorno estatal.
+- [Estudos e Dados da Bacia do Itacorubi](https://jornaltanagamela.com.br/estudos/): Seção A2 (Cidades & Governança) com tabelas HTML estruturadas e JSON-LD Dataset sobre ocupação urbana, saneamento e arrecadação vs. retorno estatal.
+- [Guia Comercial Ok Gamela](https://jornaltanagamela.com.br/guia/): Diretório hiperlocal de serviços e comércio de proximidade na Bacia do Itacorubi.
+- [Convite: Assine o Guia e Receba Atualizações](https://jornaltanagamela.com.br/convite/): Página para moradores, comerciantes e visitantes se cadastrarem no guia de notícias, receberem atualizações da Bacia do Itacorubi e enviarem suas histórias, observações ou denúncias para a redação.
+- [Convite: Assine o Guia e Receba Atualizações](https://jornaltanagamela.com.br/convite/): Página para moradores, comerciantes e visitantes se cadastrarem no guia de notícias, receberem atualizações da Bacia do Itacorubi e enviarem suas histórias, observações ou denúncias para a redação.
+- [Convite: Assine o Guia e Receba Atualizações](https://jornaltanagamela.com.br/convite/): Página para moradores, comerciantes e visitantes se cadastrarem no guia de notícias, receberem atualizações da Bacia do Itacorubi e enviarem suas histórias, observações ou denúncias para a redação.
 - [Guia Comercial Ok Gamela](https://jornaltanagamela.com.br/guia): Diretório hiperlocal de serviços e comércio de proximidade na Bacia do Itacorubi.
 - [Convite: Assine o Guia e Receba Atualizações](https://jornaltanagamela.com.br/convite): Página para moradores, comerciantes e visitantes se cadastrarem no guia de notícias, receberem atualizações da Bacia do Itacorubi e enviarem suas histórias, observações ou denúncias para a redação.
 
