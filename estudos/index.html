@@ -61,7 +61,7 @@
             --border: #e2e8f0;
         }
 
-        * {
+            * {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
@@ -423,6 +423,18 @@
             margin-bottom: 0.45rem;
         }
 
+        .sources a {
+            color: #0f172a;
+            font-weight: 500;
+            text-decoration: underline;
+            text-decoration-color: var(--accent);
+            text-underline-offset: 2px;
+        }
+
+        .sources a:hover {
+            color: var(--danger-dark);
+        }
+
         /* RODAPÉ */
         footer {
             background-color: var(--bg-dark);
@@ -770,11 +782,36 @@
             <section class="block" id="fontes">
                 <h2>4. Fontes Primárias e Institucionais</h2>
                 <ul class="sources">
-                    <li><strong>IBGE — Censo Demográfico 2022:</strong> Tabelas SIDRA 9922 e 9923 e Agregados por Setores Censitários (população, domicílios e rendimento nominal médio mensal do responsável).</li>
-                    <li><strong>Prefeitura Municipal de Florianópolis (PMF):</strong> Mapas e relatórios da Rede de Planejamento (IPUF/REPLAN) e PMGIRS/PMF.</li>
-                    <li><strong>UFSC:</strong> Notas técnicas do Departamento de Engenharia Sanitária e Ambiental sobre a Bacia do Itacorubi.</li>
-                    <li><strong>TCE/SC:</strong> Auditoria técnica sobre a capacidade projetada e a carga atendida da ETE do Itacorubi.</li>
-                    <li><strong>Observatório ACATE, Sindifisco/SC e Fórum da Bacia do Itacorubi (FBI):</strong> Indicadores de economia tecnológica, potencial de consumo e mobilização comunitária.</li>
+                    <li>
+                        <strong><a href="https://censo2022.ibge.gov.br/" target="_blank" rel="noopener">IBGE — Censo Demográfico 2022</a>:</strong>
+                        Tabelas SIDRA 9922 e 9923 e Agregados por Setores Censitários (população, domicílios e rendimento nominal médio mensal do responsável).
+                    </li>
+                    <li>
+                        <strong>Prefeitura Municipal de Florianópolis (PMF):</strong>
+                        Mapas e relatórios da
+                        <a href="https://redeplanejamento.pmf.sc.gov.br/pt-BR/planos/bairros" target="_blank" rel="noopener">IPUF/REPLAN</a>,
+                        <a href="https://strapi.redeplanejamento.pmf.sc.gov.br/uploads/RAPI_2023_e13cb840f5.pdf" target="_blank" rel="noopener">RAPI 2023</a> e
+                        <a href="https://strapi.redeplanejamento.pmf.sc.gov.br/uploads/Diagnostico_do_PMGIRS_Florianopolis_643aaa52b1.pdf" target="_blank" rel="noopener">PMGIRS/PMF</a>.
+                    </li>
+                    <li>
+                        <strong>UFSC:</strong>
+                        Notas técnicas do
+                        <a href="https://ens.ufsc.br/" target="_blank" rel="noopener">Departamento de Engenharia Sanitária e Ambiental (ENS)</a>
+                        sobre a Bacia do Itacorubi.
+                    </li>
+                    <li>
+                        <strong>TCE/SC:</strong>
+                        <a href="https://www.tcesc.tc.br/sites/default/files/controle_publico_n09.pdf" target="_blank" rel="noopener">Auditoria técnica (Controle Público nº 09)</a>
+                        sobre a capacidade projetada e a carga atendida da ETE do Itacorubi.
+                    </li>
+                  <li>
+                        <strong>
+                            <a href="https://www.observatorioacate.com.br/florianopolis" target="_blank" rel="noopener">Observatório ACATE</a>,
+                            <a href="https://sindifisco.org.br/noticias/cinco-cidades-concentram-40-do-consumo-em-santa-catarina" target="_blank" rel="noopener">Sindifisco/SC</a> e
+                            <a href="https://acojar.org.br/2022/12/26/forum-da-bacia-do-itacorubi-fbi/" target="_blank" rel="noopener">Fórum da Bacia do Itacorubi (FBI / ACOJAR)</a>:
+                        </strong>
+                        Indicadores de economia tecnológica, potencial de consumo e mobilização comunitária.
+                    </li>
                 </ul>
             </section>
 
