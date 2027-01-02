@@ -1,0 +1,27 @@
+# Plano: otimização GEO/SEO do Jornal Tá na Gamela
+## Problema e abordagem
+Aplicar ao repositório `carlosscirea-byte/jornal-ta-na-gamela` as recomendações do material de referência, preservando o site estático e as informações editoriais existentes. Harmonizar metadados, domínio canônico, dados estruturados e arquivos para rastreadores; melhorar a qualidade citável de `/estudos` e `/guia`; e revisar links, formulários e referências a imagens. Não inventar fatos, fontes ou dados comerciais: lacunas serão sinalizadas para validação.
+## Escopo
+- Páginas: `index.html`, `convite/index.html`, `estudos/index.html` e `guia/index.html`.
+- Infraestrutura editorial: `robots.txt`, `sitemap.xml`, `llms.txt`, `CNAME` e `src/types/gamela.ts`.
+- Recursos: referências a `assets/` e imagens apontadas pelo guia.
+- Manter `https://jornaltanagamela.com.br` como domínio canônico e manter acesso amplo aos rastreadores de IA, conforme confirmado pelo usuário.
+- Configuração de DNS/redirecionamento de um domínio alternativo não será presumida como controlável pelo repositório; registrar como ação externa caso se aplique.
+## Constatações da inspeção
+- A página inicial e `/estudos` já têm JSON-LD; o guia também lista entidades `LocalBusiness`, mas os dados e os itens visíveis precisam ser consistentes e verificáveis.
+- O canonical de `/estudos` não usa barra final, enquanto o sitemap e os links internos usam; padronizar de acordo com as URLs efetivamente servidas.
+- `/estudos` tem tabelas semânticas e `Dataset`, porém as fontes são citadas genericamente, sem links diretos para verificar os números.
+- O inventário inclui apenas duas imagens; cinco referências de imagem no guia não correspondem a arquivos versionados e dependem de fallback visual.
+- `robots.txt`, sitemap e `llms.txt` existem e precisam permanecer coerentes com as páginas publicadas e o domínio canônico.
+## Etapas
+1. Harmonizar título, descrição, canonical e metadados de compartilhamento entre as páginas; alinhar identidades e relações no JSON-LD com o conteúdo visível.
+2. Fortalecer `/estudos`: preservar tabelas acessíveis, descrever o conjunto de dados com precisão e associar afirmações às fontes que possam ser verificadas; não alterar métricas sem evidência.
+3. Ajustar `/guia`: alinhar dados estruturados e listagens visíveis e manter fallback acessível para imagens ausentes; não completar dados de empresas por suposição.
+4. Sincronizar `robots.txt`, `sitemap.xml` e `llms.txt` com rotas, domínio e política de rastreamento aprovada; revisar consistência básica do tipo compartilhado.
+5. Revisar a página de convite, seus formulários e links para manter operação compreensível e acessível sem introduzir backend ou dependências.
+6. Validar HTML, JSON-LD, rotas, referências de recursos e comportamento das interações afetadas.
+## Considerações
+- O repositório não contém configuração de DNS; redirecionamentos 301 de domínios alternativos exigem configuração fora dele.
+- Não há URLs de fontes primárias detalhadas para todos os números apresentados; só serão adicionadas referências quando a fonte e o dado correspondente puderem ser confirmados.
+- As imagens ausentes do guia serão tratadas sem gerar imagens substitutas nem inventar ativos.
+- Nenhum código do repositório foi alterado nesta etapa de planejamento.
